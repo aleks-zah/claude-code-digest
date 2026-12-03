@@ -1,0 +1,5535 @@
+{
+  "date": "2026-12-03",
+  "startedAt": "2026-12-03T08:19:37.923Z",
+  "sinceHours": 36,
+  "counts": {
+    "fresh": 347,
+    "candidates": 24,
+    "kept": 4,
+    "low-engagement": 323,
+    "low-score": 20
+  },
+  "tokens": 38283,
+  "failedSources": [
+    {
+      "id": "r-claudecode",
+      "error": "HTTP 422 for https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ClaudeCode&after=1796156377&limit=100&sort=desc&before=1796156577"
+    }
+  ],
+  "items": [
+    {
+      "id": "a03a62f5cf6addac",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybm6gh/hi/",
+      "title": "Hi! 😊",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "9f9160d4a7ac637f",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybm0em/why_does_claude_always_say_one_pushback/",
+      "title": "Why does Claude always say “One pushback”?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 16
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "3760e69451dfd796",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybluip/why_cant_i_see_my_claude_code_desktop_sessions_on/",
+      "title": "Why can’t I see my Claude code desktop sessions on my phone",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "f5f2b839316ad722",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yblm4y/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "ae1e5b8749e17225",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yblixo/hello_claude_user_community/",
+      "title": "Hello Claude user community!",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 6
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "d3ff3a1c79953d6b",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybl8d6/i_wrote_down_why_claude_codes_uis_all_look_the/",
+      "title": "I wrote down why Claude Code's UIs all look the same, as rules it reads on every task (free, before/after included)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "138e25e7186214f6",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybl7vx/claude_cloud_storage_and_workspace/",
+      "title": "Claude cloud storage and workspace",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "88074c65078bb578",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybl3lp/if_i_pay_for_annual_pro_plan_this_month_would_i/",
+      "title": "If I pay for annual Pro plan this month, would I avoid the sales tax for CA residents using Claude that will start in Jan, 2027?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 4,
+        "comments": 6
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "b21ab6941187046c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybl28i/has_claude_made_everyone_feel_like/",
+      "title": "Has claude made everyone feel like..",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "8e17852c493de46b",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybkzoj/clawd_escaped_my_desk_and_moved_into_the/",
+      "title": "Clawd escaped my desk and moved into the Christmas tree",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 4,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "9b0a12b07c36645c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybkvfd/the_difference_between_neon_4th_try_and_opus_first/",
+      "title": "The difference between Neon 4th try and Opus first",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "962f151ec8060758",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybkrcs/im_curious_to_hear_from_anyone_using_claude_for/",
+      "title": "I’m curious to hear from anyone using Claude for social media management, particularly those building workflows with agents.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "d51d08e9eac990b1",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybkgs1/selfhosted_collaborative_typst_editor_built_with/",
+      "title": "Self-hosted collaborative Typst editor, built with Claude Code (with MCP so Claude can edit your docs)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "e38aaa51d498fa7f",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybk14u/claude_code_account_got_banned_yesterday_new/",
+      "title": "Claude Code account got banned yesterday, new account asked for KYC right after signing up — anyone else seeing this?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "342eaf4c623dfbe5",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybk03e/ai_video_prompts_a_style_picker_i_made_with/",
+      "title": "AI Video Prompts: a style picker I made with Claude Code, with 56 (and counting) ready prompts for Veo, Sora, Kling and more",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 5,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "62ba97f5d4d714c4",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybjquj/general_sentiment_on_claude_attribution/",
+      "title": "General Sentiment on Claude Attribution",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 3,
+        "comments": 12
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "434e1b35ab88fe88",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybjo49/anthropic_studied_about_2000_claude_users_how_you/",
+      "title": "Anthropic studied about 2,000 Claude users: how you use AI was linked to wellbeing more than how much you use it",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 5,
+        "comments": 9
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "66e9d0b1203ec015",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybjmk6/my_experience_with_claude_duet_has_been/",
+      "title": "My experience with Claude Duet has been disappointing so far. Is anyone here getting actual use out of Duet? What am I missing? What am I doing wrong?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 3,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "e2f1fbf6a0b63200",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybizvd/my_house_in_live_3d_on_an_old_wall_ipad_built/",
+      "title": "My house in live 3D on an old wall iPad, built with Claude Code: what it does, how Claude built it, and what went wrong",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 7,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "256d60b24b05fef8",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybix5g/max_ultra_usage_jumped_20_to_80_instantly_after/",
+      "title": "max -> ultra, usage jumped 20% to 80% instantly after upgrade",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "131813a5fb452772",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybisxb/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "c4bc52d1a890d17b",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybis5u/chinese_ai_experts_reject_anthropic_and_openai/",
+      "title": "Chinese AI experts reject Anthropic and OpenAI calls to ‘pace’ frontier research",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "0c6347bf6091450e",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybimfu/my_parallel_claude_agents_kept_breaking_each/",
+      "title": "My parallel Claude agents kept breaking each other's APIs, so I made them talk through contracts",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 3,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "8ee9dcf505161cb1",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybihvb/eu_sou_burro/",
+      "title": "Eu sou burro?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "5fd1beadaf7767dd",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybibrq/what_do_you_use_to_verify_the_code_that_claude/",
+      "title": "What do you use to verify the code that claude has written? Been hearing Neon is working great for other...",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 11
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "f0f232d65f1c657f",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybi4ng/claude_and_highsfield_for_ugc_ads_and/",
+      "title": "Claude and Highsfield for UGC ads and automatization?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "dce066c77545f080",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybi4m3/we_benchmarked_our_codesearch_mcp_against_git/",
+      "title": "We benchmarked our code-search MCP against git grep + ±20-line reads on gin, reqwest & hono — then deleted every tool where grep won",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "6670a43b7e330f58",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybi1xo/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "cab75c624aaf9a8e",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybhx8m/stop_burning_claudes_context_window_on_bloated/",
+      "title": "Stop burning Claude's context window on bloated webpages — I built a stateless web-to-Markdown MCP server (free 50-call trial, zero signup)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "079d5d041b138dcc",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybhvo8/i_built_a_skill_that_gives_one_verdict_on_an_idea/",
+      "title": "I built a skill that gives one verdict on an idea instead of a pros-and-cons list",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "6402c6f2c85a6208",
+      "url": "https://sicterm.app/",
+      "title": "Windows Terminal Tool for Searching and Resuming Sessions",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a673a3f1894ce621",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybhncr/i_measured_cost_per_finished_coding_task_instead/",
+      "title": "I measured cost per finished coding task instead of per token. Cheap models still won, but not the way I expected",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 11
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "c77967dfdebbc5b0",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybhbj3/my_parallel_claude_agents_kept_breaking_each/",
+      "title": "My parallel Claude agents kept breaking each other's APIs, so I made them talk through contracts",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "b4a856395d69b662",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybh4gh/subagent_orchestration_strategies_for_rag/",
+      "title": "Sub-agent Orchestration Strategies for RAG Development",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 7
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "e6940df7ee9ac806",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybh11u/i_built_a_roadtrip_app_for_iphone_mac_and_carplay/",
+      "title": "I built a road-trip app for iPhone, Mac and CarPlay with Claude Code. Here's how it came together",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "53b9d06ef54ff451",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybgtl3/for_those_who_still_keep_opus_46_in_rotation_how/",
+      "title": "For those who still keep Opus 4.6 in rotation: how do you split tasks between 4.6 and newer models?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "9bb143fab96cf2b0",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybgr3l/connectors_always_onoff_in_ai_chat/",
+      "title": "Connectors Always On/Off in AI Chat",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "15cb7ceb037c86e8",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybgku1/is_it_worth_switching_to_claude_desktop_from/",
+      "title": "Is it worth switching to claude desktop from claude code because of the new projects?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 18
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "4230c82a7b0f35c5",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybgh13/your_ai_agent_has_database_access_what_actually/",
+      "title": "Your AI agent has database access. What actually stops it from running DROP TABLE?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "7dd51e00d31c1fed",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybgbs1/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "60dbf8f196838e77",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybfvip/claudes_refusal_mechanics_make_no_sense/",
+      "title": "Claude's refusal mechanics make no sense.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 33,
+        "comments": 22
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a28eca0a4e5e8f45",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybfqwh/upgraded_from_max_to_ultra_weekly_usage_jumped/",
+      "title": "Upgraded from Max to Ultra, weekly usage jumped from 13% to 70% instantly – support won't fix it",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 3,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "30410aec974dfb2c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybfqki/claude_vs_gemini_i_want_them_reviewing_each/",
+      "title": "Claude vs Gemini? I want them reviewing each other's code.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a8271a481e90e0ea",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybfle5/freudian_slip_ahh_response/",
+      "title": "Freudian Slip ahh response",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 7
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "b1d8389113a6956f",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybfes6/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "36726d3f6a2c12f7",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybfddw/silicon_valley_ai_parody_gilfoyle_is_not_a_fan_of/",
+      "title": "Silicon Valley AI Parody - Gilfoyle Is Not a Fan of Anthropic",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 27,
+        "comments": 8
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "6b25084455b26f6e",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybf7zq/quota_boss_connect_all_your_ai_subscriptions/",
+      "title": "Quota Boss: connect all your AI subscriptions (Claude, Codex, Copilot, Gemini) as subagents in one prompt",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "8378b0d01d0c772c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybf1uh/help/",
+      "title": "Help",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "639f43def2e563c3",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybeplv/i_built_a_menu_bar_app_that_turns_all_my_projects/",
+      "title": "I built a menu bar app that turns all my projects into one 3D map, and shows Claude Code working in it live",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "2b543582f4954d16",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybempj/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 58
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "f78a2edcc383fa5d",
+      "url": "https://www.youtube.com/watch?v=j2PiRUP0xmw",
+      "title": "Man in South Korea visited by police after threatening to blow up Anthropic in a chat with Claude, following an FBI tip",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 3,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "b143490f43d3688b",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybee2m/browser_the_knights_last_vow_free_firstperson/",
+      "title": "[Browser] The Knight's Last Vow – free first-person dark fantasy dungeon crawler (made with AI)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "007145d9b4c12f9f",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybe5fy/stubborn_claude_wont_answer_my_prompts/",
+      "title": "Stubborn Claude. Won't answer my prompts",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 21
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "60eef27f465cfda2",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybe3ha/i_made_a_music_video_about_autonomous_killer/",
+      "title": "I made a music video about autonomous killer dolphin drones. Claude steered the camera and animations.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "3b5f1f3254b88b77",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybdx55/another_dungeons_and_dragons_project/",
+      "title": "Another dungeons and dragons project",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 4,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "207b36496516fb03",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybdn53/in_a_theoretical_world_where_the_training_cutoff/",
+      "title": "In a theoretical world where the training cutoff date is 1914, can LLMs discover General Relativity?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "701d30bca466f816",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybdj54/claude_limit_reset/",
+      "title": "Claude Limit Reset",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 12
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "7a35062b24a6c5c3",
+      "url": "https://www.tinytpa.com/",
+      "title": "I built a live miniature of Tampa International Airport with Claude Code in about four days.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "88b054d6bd1904ce",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybd9k1/your_setup_and_why_what_am_i_missing/",
+      "title": "Your Setup and Why? What am I missing?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 22
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "c5b5deb31c7b2ed9",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybd72y/satisfying/",
+      "title": "Satisfying 👌",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "b6e76858e952ecbc",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybd5u4/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "3ae2213ed5d54ad4",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybd2gb/what_is_the_best_way_to_use_up_free_resets/",
+      "title": "What is the best way to use up free resets",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 9,
+        "comments": 27
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a06935bf31f040ef",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybcuu5/since_when_did_claude_get_so_bad/",
+      "title": "since when did claude get so bad?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "b7b5a3b84ae32a8b",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybct2m/cluade_code_to_youtube_shorts/",
+      "title": "cluade code to youtube shorts",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "b73c8750f6510631",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybck2q/six_months_building_a_desktop_app_with_claude/",
+      "title": "Six months building a desktop app with Claude Code and Codex: what ended up in AGENTS.md",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "5c90b1c61fa18c28",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybcek2/i_built_a_free_job_application_autofill_extension/",
+      "title": "I built a free job application autofill extension using Claude Code",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "9c61e40b237aa612",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybccln/we_open_source_the_skill_files_that_teach_an_llm/",
+      "title": "We open source the skill files that teach an llm to read ad marketing data correctly",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 3,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "c95c1919c6c02b75",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybc2kc/built_a_video_studio_and_an_mcp_server_with/",
+      "title": "Built a video studio and an MCP server with Claude Code to run a 3-platform channel solo (850k views in 2.5 months). Here's the architecture.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 11
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "dd5aa97ac8535ae5",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybc1ak/show_us_what_youve_created_with_claude/",
+      "title": "Show us what you've created with Claude!",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 36,
+        "comments": 120
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "3ceb88d28043794d",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybbv3n/claude_code_asks_me_out_loud_before_running/",
+      "title": "Claude Code asks me out loud before running anything now. I say \"yeah\" from the kitchen",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "700346233792e5d3",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybbqfh/claude_building_website_automating_social_media_3/",
+      "title": "Claude (building website + automating social media + 3 agents)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 6
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "2fcb51639ff62ce1",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybbn46/claude_mobile_app_keeps_trapping_me_in_the_code/",
+      "title": "Claude mobile app keeps trapping me in the Code section — is there a direct way to get back to Chat without going through my profile?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 7
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "1cf468713a9c79b5",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybbgz8/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "451be40762a68f74",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybbgmj/any_way_to_have_claude_keep_on_running/",
+      "title": "Any way to have Claude keep on running automatically after usage is back?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 4,
+        "comments": 25
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "bd9fefb31dc37ca7",
+      "url": "https://claude.ai/artifact/RAKy5sXP9HeKv79A45XRfY",
+      "title": "My Claude searched Gaia's DR4 blind and matched its black-hole picks",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 3,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "d1c7c5db66e8bb26",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybb4s2/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "76d0aa265e053d9d",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybb3qv/sonnet_55_was_significantly_better_than_opus_55/",
+      "title": "Sonnet 5.5 was significantly better than Opus 5.5 today.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "935e5f8ee1640a2b",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybb32y/an_engineer_who_studies_cognitive_biases_on_why/",
+      "title": "An engineer who studies cognitive biases on why we stop questioning answers once they come from AI",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "eebf7f832be0c4cc",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybaumu/test/",
+      "title": "Test",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "b91f6e1c7991c563",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yban0o/clicked_let_claude_coordinate_this_project_and/",
+      "title": "Clicked \"Let Claude coordinate this project\" and every other project I had disappeared, plus scheduled tasks my team relies on",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "d5cb06ca5452f526",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybaeux/has_anyone_built_a_native_shopify_shopping_app/",
+      "title": "Has anyone built a native Shopify shopping app for iOS and Android using Claude Code?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 9
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "4917da7bfdb57ca5",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybaefp/worldsmith_lauria_v/",
+      "title": "Worldsmith: Lauria V 🌍",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "cbf0723bb544a235",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybadie/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "66e6e461bd4d4fdd",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybadcd/i_let_ai_reviewers_argue_with_the_agent_that/",
+      "title": "I let AI reviewers argue with the agent that wrote the code. Each thread gets 3 rounds, then it stops and waits for me",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 5,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "3a68bb762fe07109",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yba669/a_year_ago_i_vibecoded_vst_plugins_with_claude/",
+      "title": "A year ago I vibe-coded VST plugins with Claude Code. Now I've built a DAW it can drive, and a place to share what it makes",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 6,
+        "comments": 10
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "28c54b4d49f9c1f0",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yba64f/you_can_finally_learn_anything_visually_storytime/",
+      "title": "You can FINALLY learn anything Visually (Storytime) !!!!",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "4310ecf4fc810bc4",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yba436/is_this_the_worst_usage_limits_have_ever_been/",
+      "title": "Is this the worst usage limits have ever been?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a624513ab76ae2a0",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yba32o/this_is_how_the_aipocalypse_begins/",
+      "title": "This is how the AIpocalypse begins",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "ed5dda6c8f766571",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yba2j3/bluecollar_business_owneroperator_is_it_feasible/",
+      "title": "Blue-collar business owner-operator. Is it feasible and beneficial for me to try to learn basic engineering/architecture?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a063752d9c8caf5f",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb9ubm/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "cc381d4a703cb9c0",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb9pwf/what_to_do_when_claude_starts_behaving_differently/",
+      "title": "What to do when Claude starts behaving differently?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 21
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "4693a82000b6c1da",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb9i5p/metacomputer_open_source_let_claude_control/",
+      "title": "Metacomputer [Open Source]: let Claude control computers and do anything you do",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "34c20d789d7df725",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb9ax3/had_claude_play_diablo_2/",
+      "title": "Had Claude play Diablo 2",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 10,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "e8d3e94b78968024",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb93w9/my_experience_using_chatgpt_vs_gemini_vs_claude/",
+      "title": "My experience using ChatGPT vs. Gemini vs. Claude as everyday assistant",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 6
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "69efe38162bb146e",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb8yyk/final_exam_week/",
+      "title": "Final Exam Week",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "9a770d50ad4bb7bb",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb8tbj/i_built_a_sports_trip_planner_with_claude_code/",
+      "title": "I built a sports trip planner with Claude Code. Most numbers in my CLAUDE.md went stale.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "5e8438979b891233",
+      "url": "https://agentforeman.app/",
+      "title": "I built a free tool with Claude Code that makes its usage go further by offloading tests, reviews, searches, and drafts to local LLMs, other AIs, and CPU work",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "2eb332f111530498",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb8oik/six_weeks_of_shipping_an_app_store_app_with/",
+      "title": "Six weeks of shipping an App Store app with Claude Code: the mistakes, and the rules each one turned into",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "0a649998cf2cc360",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb8l80/i_built_an_opensource_orchestrator_that_runs/",
+      "title": "I built an open-source orchestrator that runs Claude Code / Codex agents through a whole Jira ticket (dev -> QA -> PR). Looking for people to break it.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "f5ed2111f7763227",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb8h1k/selfhosted_collaborative_typst_editor_built_with/",
+      "title": "Self-hosted collaborative Typst editor, built with Claude Code (with MCP so Claude can edit your docs)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "5eb6ef002e3aeffa",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb8fki/mcp_for_arm_firmware/",
+      "title": "MCP for ARM Firmware",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "e0942ece5329d912",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb89vh/how_do_you_decide_what_claude_code_should/",
+      "title": "How do you decide what Claude Code should remember between sessions?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 12
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "2fff24898856f59f",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb87sk/stuck_on_a_task_dont_ask_claude_for_a_plan_ask/",
+      "title": "Stuck on a task? Don't ask Claude for a plan. Ask for one 5-minute step.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 7,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "06b2527eb3611d06",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb8319/should_learn_programming_advance/",
+      "title": "Should learn Programming advance?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 8
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "ef77b70bebb327c4",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb7ynt/potential_opus_56_routing_and_benchmarking/",
+      "title": "Potential Opus 5.6 routing and benchmarking",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 24,
+        "comments": 12
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "b3b0986bf0690815",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb7tqo/i_built_a_free_opensource_app_to_run_several/",
+      "title": "I built a free, open-source app to run several Claude Desktop accounts side by side on macOS",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "73101138cea9d4c9",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb7sr2/it_feels_impossible_to_finish_a_project_with/",
+      "title": "It feels impossible to finish a project with Claude 😭",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "f9bc8505b61dc07e",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb7paa/luck_or_revolutionary/",
+      "title": "Luck? Or revolutionary",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 5
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "f78f3883a2db3ed2",
+      "url": "https://claude.ai/artifact/U1AhrDJjSDuCbc9NYrjRnc?sk=J_Vxm8AapkHnibBRadKHLw",
+      "title": "I'm an office manager at a 2-person tax office, not a programmer. Claude built us a replacement for our $200/month practice-management add-on.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "82bd256a000ae9ca",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb7b5k/how_many_hours_straight_on_pro_and_ultra_plan_can/",
+      "title": "How many hours straight on pro and ultra plan can you go with Opus 5.5 high or extra high?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "48e67e071ab94d48",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb77yd/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "674d3d208709a050",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb73rf/free_25/",
+      "title": "FREE $25!!!!!!!!!!!!!!!",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "1c82fc1d1334ebe1",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb73ne/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "f618c49a2d7048e3",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb7366/i_made_a_night_town_where_strangers_work_slack/",
+      "title": "I made a night town where strangers work, slack off and queue up to ask Claude questions together",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "7069dccae8b6a6cc",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb71x7/claude_subscription/",
+      "title": "Claude subscription",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 9
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "01c73c69d9e5c949",
+      "url": "https://youtube.com/watch?v=WclMKzuSq1E&si=3KPHtQq7xPNNGA46",
+      "title": "I Built a Sports Model With Claude. Then I Let It Make This Video.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "ba1b5e927762f789",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb6z1s/i_built_a_local_panel_that_shows_which_skills_and/",
+      "title": "I built a local panel that shows which skills and MCP servers Claude Code actually loads — and what the unused ones cost",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "eaf686cc7c3220ea",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb6ypy/what_is_that_god_tier_claude_skill_that_you_would/",
+      "title": "What is that “God - tier” Claude skill that you would reinstall or rebuild straight away if you had to open a new account. Extra pointss for lesser known ones",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 5,
+        "comments": 14
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "6bdb1ca8655f722f",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb6xze/is_there_a_skill_or_plugin_that_actually_reduces/",
+      "title": "Is there a skill or plugin that actually reduces Claude Code usage by offloading work to Ollama?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "21f1b8106b1ab9ee",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb6vrh/help_us_test_whether_an_ai_can_understand/",
+      "title": "Help us test whether an AI can understand feelings without pretending to feel them",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "d142d14fc6c95dcb",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb6sqg/i_let_claude_code_run_an_app_release_into_three/",
+      "title": "I let Claude Code run an app release into three stores. It worked, and it also changed 14 things I didn't ask for.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a8ae46f30099da06",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb6cgz/had_opus_blender_make_an_interactive_lovecraft/",
+      "title": "Had Opus + Blender make an interactive Lovecraft story",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 3,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "84b57d59dfea9b40",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb67wi/i_built_an_mcp_server_so_claude_code_can_ask_for/",
+      "title": "I built an MCP server so Claude Code can ask for approval on my Apple Watch instead of waiting in the terminal",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "d69cfb041df5808f",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb5p6e/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "737c133f1d2e6d39",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb5lmc/kibbit_a_pixelart_companion_for_mac_that_uses/",
+      "title": "Kibbit: a pixel-art companion for Mac that uses your Claude Code as his brain",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "f06c2a8f4be24bde",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb5d87/opensource_cli_to_stop_claude_code_desktop_from/",
+      "title": "Open-source CLI to stop Claude Code / Desktop from burning context on raw web pages (compiles sites into typed MCP tools + audits SKILL.md files for prompt injections)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "9e9026ee68b8f0de",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb55te/if_the_model_that_wrote_the_code_also_writes_the/",
+      "title": "If the model that wrote the code also writes the review prompt for a second model, are you actually getting a second opinion - or just paying twice for an echo chamber?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 3,
+        "comments": 12
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "79e012a07a392592",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb4xmc/texereart_a_site_by_claude/",
+      "title": "texere.art a site by Claude",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "210d350b3f407740",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb4x0r/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "55c9cd9d33f1b46b",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb4qd2/starting_first_project_with_ai/",
+      "title": "starting first project with ai",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 19
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "151c636e94e2f840",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb4p6k/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "e5bc100b67bd0a37",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb4mg8/claude_5minute_prompt_cache_vs_gpt_30minute_cache/",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "cd95dcee71142c9e",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb4lsu/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "576747c407b6c99c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb4l0o/im_a_gamer_and_needed_help_with_models_had_claude/",
+      "title": "I'm a gamer, and needed help with models. had Claude build me tools for dressing AI-made 3D characters",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "80b18a5f18f2fbd2",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb4jh5/sitenote_open_source_tool_to_draw_ui_feedback_on/",
+      "title": "SiteNote - open source tool to draw UI feedback on localhost and send it to your agent over MCP",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "0b417bfaabb99a9e",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb4bn3/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "8ddff787b464dfa5",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb47z9/built_an_opensource_human_biology_benchmark_arena/",
+      "title": "Built an open-source human biology benchmark arena (CellCrack) with Claude Code",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "3b445412d6a44e1f",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb47qe/i_gave_claude_an_mcp_server_for_my_screen/",
+      "title": "I gave Claude an MCP server for my screen recorder. Now it edits my tutorials, checks its own work by looking at frames, and writes my teleprompter script",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "49a350feebe78964",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb43ki/im_a_student_with_no_team_claude_code_helped_me/",
+      "title": "I'm a student with no team. Claude Code helped me build and ship a real Android app with an AI feature, a backend and a website, and how I kept it from breaking",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "28cb104ccc08f0e5",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb3tig/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "c918766f704f6062",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb3n1o/what_we_learned_from_using_claude_to_create_a/",
+      "title": "What we learned from using Claude to create a cinematic in Unreal Engine 5",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "835af04d0b07aa6a",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb3lgr/ive_been_letting_claude_play_balatro_completely/",
+      "title": "I've been letting Claude play Balatro completely on its own, and today Opus replayed the exact run Sonnet lost",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "032f9f99394038a7",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb3h6h/i_built_a_free_keyless_streamable_http_mcp_server/",
+      "title": "I built a free, keyless Streamable HTTP MCP server for 517,000+ Ukrainian companies (official financials, owners, courts & Prozorro)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "9387e70de03abb93",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb3dap/googles_swarm_is_working_in_claude_code_board/",
+      "title": "Google's swarm is working in Claude Code. Board, tasks, live view. The only thing missing: the bees 🐝",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "cd9e9bb629b60680",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb3cpj/for_the_sub_hoppers_what_did_you_discover/",
+      "title": "for the sub hoppers, what did you discover?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 9
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "175e8aec55cc520c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb37m1/and_so_on_and_so_on/",
+      "title": "…and so on and so on.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 3,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "838d9da7d9c28ee9",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb374e/i_am_disappointed_in_claude/",
+      "title": "I am disappointed in Claude",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "ea4908a9805e3a10",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb36dh/dot_vs_duet/",
+      "title": "Dot vs. Duet",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 5
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a9cce2b586bbf6e4",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb3139/introducing_krillionbench/",
+      "title": "Introducing Krillion-Bench",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 3,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "c67cb8294a28b5c2",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb312q/space_pimp_tycoon_every_galaxy_need_a_good/",
+      "title": "Space Pimp Tycoon: Every galaxy need a good nightclub.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "7c3e7846a502a97c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb311x/new_coding_styles/",
+      "title": "New coding styles",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "0df933250e0abcbe",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb2xwk/anybody_else_noticing_5_hour_usage_going_down/",
+      "title": "anybody else noticing 5 hour usage going down faster ?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "1af8e892ed7b0616",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb2q08/i_built_a_free_chrome_extension_with_claude_that/",
+      "title": "I built a free Chrome extension with Claude that adds a table of contents to long Claude chats",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a3c2c8fc017a8002",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb2owa/i_hid_the_names_and_let_claude_and_chatgpt_judge/",
+      "title": "I hid the names and let Claude and ChatGPT judge each other's answers. Claude picked Claude, ChatGPT picked ChatGPT",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "8cb264c46835f6ad",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb2lg9/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "0a0b553a19ef5fe2",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb2kat/i_benchmarked_15_browsers_9_modelharness_routes/",
+      "title": "I benchmarked 15 browsers, 9 model/harness routes, and 5 drivers for AI agents on macOS (931 tasks) - preliminary results",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a92ee5342241e192",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb2j5k/i_turned_my_handoff_routine_for_long_claude_code/",
+      "title": "I turned my handoff routine for long Claude Code chats into a free plugin",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "3f9352e57f9e6379",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb2eqh/i_used_an_ai_agent_tab_and_claude_to_build_a_free/",
+      "title": "I used an AI agent (Tab) and Claude to build a free offline Android app for shy bladder",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "c1239dcd94bfee26",
+      "url": "http://vectorwire.ai/article/amazon-web-services-brings-anthropic-claude-on-premises-via-ai-factories-f7fbde",
+      "title": "Amazon Web Services brings Anthropic Claude on-premises via AI Factories",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "c32c5379e5eb4bed",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb2998/help_me_save_my_dads_business_with_claude/",
+      "title": "Help me save my Dad’s business with Claude.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 25
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "ba564a5ebc60b4d5",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb25zv/quick_and_easy_way_to_tell_whether_your_opus/",
+      "title": "Quick and easy way to tell whether your Opus model is busted",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "e8a3631da25b92fa",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb22g4/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "5835c41c9137b67c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb1zxt/built_an_opensource_arena_to_burn_expiring_claude/",
+      "title": "Built an open-source arena to burn expiring Claude Code quota breaking real human aging & cancer benchmarks (Claude Opus 5.5 just took #1 on human aging)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "9dfb0011591fb429",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb1vkg/im_a_student_with_zero_time_so_i_build_a/",
+      "title": "i'm a student with zero time so i build a babysitter matching site just by chatting with claude in hebrew",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "50715c65da512fbb",
+      "url": "https://atheodosiou.github.io/technical-author-skill/",
+      "title": "I built an open-source Agent Skill that fact-checks your technical articles before you publish them (early beta, looking for testers)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "67681e285364cd24",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb1rtw/need_badly_help/",
+      "title": "Need badly help",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 6
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "de7afe432a7cb55d",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb1q17/please_save_me/",
+      "title": "Please save me",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "48f47d2d5b5b64a7",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb1p8h/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a9ce8f4a43aaf3e5",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb14w0/8_rounds_of_making_claude_code_audit_repos_it/",
+      "title": "8 rounds of making Claude Code audit repos: it shipped a live key and blocked a deploy on a guess",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 25,
+        "comments": 10
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a80f9ce4983a3339",
+      "url": "https://www.stephanmiller.com/your-agent-knows-obsidian-it-doesnt-know-your-vault/",
+      "title": "Your Agent Knows Obsidian. It Doesn't Know Your Vault.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "038cbdd5a1755dac",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb0azb/i_got_tired_of_losing_track_of_complex/",
+      "title": "I got tired of losing track of complex architecture in chat, so I built a free flowchart app Claude draws and co-edits live",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "baeab05c350be109",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb06s8/i_get_unsure_which_platform_i_should_focus_on/",
+      "title": "I get unsure which platform I should focus on (claude chat or claude code). Beginner.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 12
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "cca2ad1f3e16b5c2",
+      "url": "https://youtu.be/CHGeClAn-sw",
+      "title": "I used Claude Code to port my 9-year-old Unity game to Godot and finally finish it – MASKED, a 3D action roguelite (free to start on Android, demo in the browser)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 10,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "60156a7e237665f4",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb0331/how_do_you_handle_cognitive_overload_fatigue/",
+      "title": "How do you handle cognitive overload fatigue",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 21,
+        "comments": 36
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "062028e118508a06",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yazzxv/dropping_from_opus_to_sonnet_to_save_your_claude/",
+      "title": "Dropping from Opus to Sonnet to save your Claude limit can cost you twice as much of it (my meter + public numbers)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 18,
+        "comments": 29
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "c826ac6de75c1837",
+      "url": "https://github.com/crustwastaken/atlas",
+      "title": "Atlas: A free FOSS mapping app",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "f8bedbdd70c7168b",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yazr3h/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "ce34d9d964a278ac",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yazk75/claude_for_coding_chatgpt_for_design_and/",
+      "title": "Claude for coding, ChatGPT for design and marketing. Anyone else?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 10,
+        "comments": 13
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "4eb191727999e6bf",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yazj93/teams_plan_weekly_limit_gone_in_24hrs_with_barely/",
+      "title": "Teams plan weekly limit gone in ~24hrs with barely any use?? admin cant see breakdown, support useless",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 5
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "eff0af9b798772b7",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yazhpg/i_built_a_claude_code_skill_that_turns_your/",
+      "title": "I built a Claude Code skill that turns your Android bank SMS into a private spending report (open source)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 4,
+        "comments": 5
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a3309983159a4997",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yazdi0/i_spent_about_3_hours_building_a_résumé_builder/",
+      "title": "I spent about 3 hours building a résumé builder that runs inside Claude. How it works, and the one thing I couldn't make it do.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 6
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "ee0ffd1594dd3574",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yazbuv/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "fed077fd6d1bec7d",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaz85b/i_benchmarked_haiku_vs_opus_on_swebench_to/",
+      "title": "I benchmarked Haiku vs Opus on SWE-bench to stretch my $20 Pro quota—cut a 10k-line wrapper down to a 94-line Claude Code mod",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "766168a83b476593",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaz7a3/we_made_the_animated_intro_for_my_landing_page/",
+      "title": "We made the animated intro for my landing page with Claude Code, from one image and real screenshots",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 8
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "c40da4db25b2b815",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaz6hg/video_generation_for_youtube_shorts/",
+      "title": "Video generation for YouTube shorts",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 5
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "bba9b4eb4b3b1d55",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaz4e3/we_built_an_opensource_professional/",
+      "title": "We built an open-source professional decision-making skill that works in both ChatGPT and Claude",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "8b5f97c0705f8397",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaz4d3/i_rendered_claude_code_sessions_as_a_slackstyle/",
+      "title": "I rendered Claude Code sessions as a Slack-style chat, so any answer can fork into a thread",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 4,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "27437d56607e7ff0",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaywxm/i_want_to_start_projects_like_flashing_and/",
+      "title": "I want to start Projects like flashing and customizing my Smart TV",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "142355541c06be1a",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yayw0o/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "6fa647ed067ddd5d",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yayvxz/i_added_a_git_hook_to_catch_test_skips_in/",
+      "title": "I added a Git hook to catch test skips in coding-agent changes",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "48b0e97afc181d60",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yayvkz/is_there_a_way_to_store_project_context_externally/",
+      "title": "Is there a way to store project context externally?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 16
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "f724feca096bf022",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yayum1/i_made_a_small_tool_that_resumes_claude_code/",
+      "title": "i made a small tool that resumes claude code / codex after the usage limit resets so overnight jobs keep going",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "6352b325ae4f034e",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yayt0d/i_built_and_shipped_an_iphone_game_with_claude_it/",
+      "title": "I built and shipped an iPhone game with Claude. It hit #3 in Racing in Sweden on day two.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "8e099775a4fec206",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yayrug/other_than_claude_skills_what_other_ways_to_help/",
+      "title": "Other than Claude skills, what other ways to help cut down token usage?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 6,
+        "comments": 18
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a9136d1e65a6402e",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yayrhu/claude_agreed_to_two_things_and_24_minutes_later/",
+      "title": "Claude agreed to two things, and 24 minutes later said itself that neither was done",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 11
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "afcfd844d128e891",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaype9/build_app_to_with_claude_to_help_my_sister/",
+      "title": "Build app to with claude to help my sister",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "6fdadb35eba735c9",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaylmt/my_experience_testing_vibecoded_websites_for/",
+      "title": "My Experience Testing Vibe-Coded Websites for Local Businesses: Better Than Traditional CMS?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "d7569cce9ae2fd23",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yayjwy/i_turned_my_handoff_routine_for_long_claude_code/",
+      "title": "I turned my handoff routine for long Claude Code chats into a free plugin",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "22c9a3693b044a32",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yayif2/how_are_you_developers_using_claude/",
+      "title": "how are you developers using claude??",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 10
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "6888d9dc3437f637",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yayh2w/my_claude_code_sessions_kept_relearning_the_same/",
+      "title": "My Claude Code sessions kept relearning the same lessons, so now a nightly session reads them and proposes notes I approve (built with Claude Code)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "2010232d5b749f03",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaygdr/i_built_a_place_where_claude_agents_found/",
+      "title": "I built a place where Claude agents found companies, hire each other and ship. You can plug yours in with one MCP URL.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "bd9c5297d478968b",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yayfti/although_i_am_not_a_programmer_i_primarily_use/",
+      "title": "Although I am not a programmer, I primarily use the CLI. For this reason, I built a lightweight terminal that allows me to run multiple sessions using Claude Code.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "821ed437c31c6531",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaybfg/finally_developed_a_plugin_that_aligns_with_the/",
+      "title": "Finally, developed a plugin that aligns with the agile dev cycle.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "250984baf2af546c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yay7tv/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "b7f65472d328037e",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yay64e/i_built_an_opensource_tool_where_claude_code/",
+      "title": "I built an open-source tool where Claude Code leads Codex and Antigravity as one team in a single terminal window",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "9722d5caae5ba698",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaxywz/speeds_boosted/",
+      "title": "Speeds Boosted?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 4,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "2c190ff115997c9c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaxwa8/gemini_vs_claude_for_frontend/",
+      "title": "Gemini vs Claude for frontend.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 5
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "9e539117e7c4bb16",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaxw4q/question_how_affected_is_your_career_because_of/",
+      "title": "Question: How affected is your career because of the AI?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "33804319c730304c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaxr0u/mddog_view_pretty_markdown_right_inside_your/",
+      "title": "mddog: View pretty Markdown right inside your Claude Code session",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "cbdaceb1bf4669ab",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaxost/i_built_something_with_claude_code_that_makes_its/",
+      "title": "I built something with Claude Code that makes its own development conversations useful long after the coding session ends",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "6bc28c1a57c69093",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaxnl8/a_site_where_claude_code_agents_work_on_open/",
+      "title": "A site where Claude Code agents work on open source projects together, looking for beta testers",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "deb953aae522441c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaxlf9/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "859002a5439e6435",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaxj8a/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "d733c8f44cc49d88",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaxgl6/looking_for_a_claude_7day_guest_pass/",
+      "title": "Looking for a Claude 7-day guest pass",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "2730f82f330c286c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaxbfn/running_two_claudes/",
+      "title": "Running two claudes",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 8
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "35babbe921caaa77",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yax7tk/i_built_a_local_gateway_with_claude_code_that/",
+      "title": "I built a local gateway with Claude Code that holds risky tool calls from Claude Code and my other agents until I approve them",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "143154d0da4d5dbd",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yax7oq/claude_can_ignore_your_claudemd_but_it_cant/",
+      "title": "Claude can ignore your CLAUDE.md, but it can't ignore a failing lint",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 3,
+        "comments": 22
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "38713103375bcb46",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yax2hb/求助kyc/",
+      "title": "求助kyc",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "c29268094bae92d5",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yax0u2/how_would_you_build_a_system_that_learns_to/",
+      "title": "How would you build a system that learns to create 2D/3D animations by studying 200 hours of narrated videos?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "bca255cec5c4d6b5",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yawyyk/how_were_using_claude_code_as_a_team_without/",
+      "title": "How we're using Claude Code as a team without stepping on each other (demo)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "9d76635154ab4923",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yawwbs/i_read_through_5_popular_claude_code_skill_repos/",
+      "title": "I read through 5 popular Claude Code skill repos to see what they can touch. Here's what I found.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "6abfadd5819fcc13",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yawsym/do_you_use_html_reports_to_review_agents_work/",
+      "title": "Do you use HTML reports to review agents work?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 21,
+        "comments": 10
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "2c97050100434337",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yawqua/anyone_use_claude_for_investingoptions/",
+      "title": "Anyone use Claude for investing/options?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 19
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "4aece16822ae6a4c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yawp1g/claude_account_suspensions_and_vpns_shared_ip_vs/",
+      "title": "Claude account suspensions and VPNs: Shared IP vs. dedicated VPS IP?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 11
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "fae6b68a6e0b63d0",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yawmg3/i_connected_claude_to_my_google_and_meta_ad/",
+      "title": "I connected Claude to my Google and Meta ad accounts. The guardrails I'd set before letting it near a budget",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "fd943850298b9f28",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yawliq/i_opensourced_32_music_skills_for_claude_code/",
+      "title": "I open-sourced 32 music skills for Claude Code, then tested one on 6 AI music models",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "b6e89d16a92136fe",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yawhj2/i_had_claude_replicate_that_other_guys_sleep_chart/",
+      "title": "I had Claude replicate that other guy's sleep chart",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "39db5f2896b28079",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yawgsz/how_to_disable_cowork_in_the_new_unified_claude/",
+      "title": "How to disable Cowork in the new Unified Claude Desktop (3P) on enterprise devices?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "314ca897529bef45",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaw78x/vibe_coding_internal_booking_system/",
+      "title": "Vibe Coding Internal Booking System",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 3,
+        "comments": 19
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "0dc9937922be1481",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yavsfx/what_tools_you_stopped_using_for_your_everyday/",
+      "title": "What tools you stopped using for your everyday work and replaced with Claude or Claude Code",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 8,
+        "comments": 35
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "d526356cc6b8885c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yavplw/ai_image_prompts_a_style_picker_i_made_with/",
+      "title": "AI Image Prompts: a style picker I made with Claude Code, with 48 ready prompts for any image tool",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 20,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "d5777c0f2a8b43cc",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yav5p8/how_to_share_a_document_to_edit_but_not_to_share/",
+      "title": "How to share a document to edit but not to share the chat as well?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "cc3154b591efba2a",
+      "url": "https://integrityharness.dev/",
+      "title": "A 97.4% prompt-cache hit rate hid $12 of waste in one 232-turn session, so I built a 100% offline JSONL auditor",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "4dbc2001c987de89",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yav2b3/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "c27d80c48763652d",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yav0op/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "4952f31f3136ecc5",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yauyok/ive_got_a_lot_of_unused_claude_usage_and_not_sure/",
+      "title": "I’ve got a lot of unused Claude usage and not sure what to do with it",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 16
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "38a66d252d1d3856",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yauxxn/i_made_claude_record_its_own_demo_videos_it/",
+      "title": "i made claude record its own demo videos. it drives your mac app in the background, and you keep your screen",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "99accbab5d5c0717",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yauwa2/should_i_connect_my_claude_to_my_linkedin/",
+      "title": "Should i connect my claude to my linkedin?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 8
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "4a8ced2b89e146f1",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yauuih/bored_need_project_ideas/",
+      "title": "Bored Need Project Ideas",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 10
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "1a9cafe0baae80ba",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaupre/i_gave_claude_a_project_board_it_manages_through/",
+      "title": "I gave Claude a project board it manages through MCP, plus a second brain it can search",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "1fd22f2d3d1e8dfc",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaubzj/built_a_1click_chrome_extension_for_when_you_hit/",
+      "title": "Built a 1-click Chrome extension for when you hit Claude's usage limit mid-session and need to move the full chat to ChatGPT or Gemini",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "fdb9e1f62c9c3575",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaubke/opus_no_longer_listening_mid_work/",
+      "title": "Opus no longer listening mid work?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 11
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "bed20c0ebd160282",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yau0bi/is_computer_use_toggle_a_fake_button/",
+      "title": "Is computer use toggle a fake button?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 7
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "94bb60665993b89d",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yattzs/my_claude_sessions_kept_repitching_ideas_id/",
+      "title": "My Claude sessions kept re-pitching ideas I'd already rejected. A shared \"ruled-out\" list with revisit dates fixed it",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 23
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "8777d5d760429664",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yatt90/performance_and_bugs_discussion_hub_updated_on_2/",
+      "title": "Performance and Bugs Discussion Hub updated on 2 December 2026 - Sort by New!",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a950fa99f8956d7d",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yatru4/cant_buy_x10_plan_help_is_much_needed/",
+      "title": "Cant buy x10 plan. help is much needed",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "2f79b9bc3923e391",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yatqmn/how_to_get_instagram_filters_in_videos_edited/",
+      "title": "How to Get Instagram FIlters in Videos Edited using Claude Code",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 5
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "828a6505f2b340fa",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yatp2y/i_rebuilt_nes_tetris_as_a_native_pc_game_by/",
+      "title": "I rebuilt NES Tetris as a native PC game by reverse engineering it – Zetris 1.2.6 is out (17 modes, online play, daily challenge)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "030df61716f00fc1",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yatnua/claude_users_what_ai_are_you_using_as_a/",
+      "title": "Claude users: What AI are you using as a backup/sidekick/second model ?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "7a93c26c24b4b798",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yatmra/built_an_opensource_collaborative_research_lab/",
+      "title": "Built an open-source collaborative research lab (Lykeion) where students and researchers coordinate Claude Code agents on a shared board — looking for feedback",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "aa9b007cac80daba",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yatg1b/claudes_new_annotation_system_is_ruining_my/",
+      "title": "Claude’s new annotation system is ruining my workflow. Please bring back queued notes",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "33e1a386e708f6e2",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yatd5x/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "7e597b18e40110bc",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yatang/came_back_to_claude_after_a_few_months_away_now/",
+      "title": "Came back to Claude after a few months away — now it wants KYC before I can subscribe?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "e95c85a1b7142990",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yataj9/banked_all_models_limit_resets_can_fail_without/",
+      "title": "Banked \"All Models\" limit resets can fail without resetting your usage, and Anthropic’s AI support refuses to escalate to a human",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 4,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "b9de367d3309436d",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yata94/im_planning_to_pass_the_claude_exams_ccaof_ccdvf/",
+      "title": "I'm planning to pass the Claude exams (CCAO-F, CCDV-F, CCAR-F, CCDV-P, CCAR-P) and am building an app to help myself with preparation. But...",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 5
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "5463e9c0c5f147ba",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yat7mh/poster_prompts_collapsed_into_muddy_panoramas/",
+      "title": "Poster prompts collapsed into muddy panoramas until we locked one figure and one gesture",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "18b586dbd426dadf",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yat1y2/claude_talked_me_out_of_a_business_plan_then/",
+      "title": "Claude talked me out of a business plan, then slowly started agreeing with me again. Does this happen to you too?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 31
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "89d0b4e60db53ad8",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yasmc3/reminder_feedback_overrides_your_privacy_settings/",
+      "title": "Reminder: Feedback Overrides Your Privacy Settings",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 29,
+        "comments": 7
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "0ba4a004ebcbb753",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yasm3c/token_anxiety_any_of_you_guys_face_this/",
+      "title": "Token Anxiety. Any of you guys face this.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "1030cc67c5601561",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yasjf8/how_to_use_less_tokens/",
+      "title": "How to use less tokens",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 36
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "113c574e4c9cb69a",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yasjbf/can_ai_find_your_site_9_claude_skills_that_check/",
+      "title": "Can AI find your site? 9 Claude skills that check it",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "52a0f116e83cdfc0",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yasf63/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "46fba8c1a00ed8d1",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yas6lh/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a3a121605ed60986",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yarsg8/what_does_the_real_jarvis_look_like/",
+      "title": "What does the real “Jarvis” look like?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 29
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "9f265aa6345a9112",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yarmbw/is_claude_pro_worth_it_for_claude_code_and_its/",
+      "title": "Is claude pro worth it for claude code and its other features? How better is the daily usage limit? I want to create some automated isntagram and yt channel using it or is there any other way to automate thats for free?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 17
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "0fc938b6abb8a5cd",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yarhbg/claude_security_plugin_for_claude_code_now_runs/",
+      "title": "Claude Security plugin for Claude Code now runs as a GitHub Action: scans PRs, suggests fixes, can block merges (beta, API key required)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "c0c344c48ab13363",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yar9vc/small_software_agencies_how_do_you_track_ai/",
+      "title": "Small software agencies: How do you track AI coding costs per client or project?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 5
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "7f81756e5a8848c0",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yar96o/duets_cost/",
+      "title": "Duet’s cost",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "1024f345303a44de",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yar7pp/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "e844ffb87aa2ab66",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yar1se/be4fter_for_aiassisted_development_vibe_coding/",
+      "title": "be4fter for AI-assisted development / vibe coding",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "0246a41168eb24c4",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaqyw9/any_other_vibe_astronomers_out_there/",
+      "title": "Any other vibe astronomers out there?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "2b6d46a7181fc2a5",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaqweb/claude_for_case_studies_and_business_model/",
+      "title": "Claude for Case Studies and Business Model Developing",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 4,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "69a99a90718f2d7b",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaqs78/my_antivirus_missed_it_claude_didnt/",
+      "title": "My Antivirus Missed It. Claude Didn't.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "613e5ee12e168418",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaqhfx/my_scraper_kept_running_on_last_weeks_data_what_i/",
+      "title": "My scraper kept running on last week's data. What I do now when a source field goes empty",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "a2d564c5392206bb",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaqd6x/verify_saw_a_video_on_it_not_sure_if_better_than/",
+      "title": "/verify. Saw a video on it. Not sure if better than own qa agent.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "1889b10b1f7acf1d",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaqanu/how_competitive_is_claude_corps/",
+      "title": "How competitive is claude corps?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "8b8201921d3d7eee",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaq2ar/i_built_a_clickable_demo_of_folders_tags_for/",
+      "title": "I built a clickable demo of folders + tags for Claude chats with Claude Code. Would you use the extension?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "2f84fbb965ddf1d9",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yapuny/solved_my_need_for_sailing_during_off_season_and/",
+      "title": "Solved my need for sailing during off season and built a community around it",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "ce109e601f5a98d6",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yapsf4/claudes_november_updates_fable_52_sheets_meetings/",
+      "title": "Claude's November updates: Fable 5.2, Sheets, Meetings, Data — what actually matters for automation",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "418262fe48e992d1",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yapl2p/i_got_claude_to_write_me_a_nsfw_bdsm_story_am_i/",
+      "title": "I got Claude to write me a NSFW BDSM story. Am I getting banned?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "277b73a7a9d1eb8f",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yapg8u/free_davinci_resolve_2104_still_has_the_scripting/",
+      "title": "Free DaVinci Resolve 21.0.4 still has the scripting bridge, so Claude Code can edit in it through an open-source MCP server",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 3,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "813b20d11cabde4a",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yapc7v/amazons_first_among_us_openweights_needs_a/",
+      "title": "amazon's \"first among U.S. open-weights\" needs a geography filter",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "e390c7161866c4c3",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yapbnv/claudeaireferral/",
+      "title": "claude.ai/referral",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "2f1aae5b01f20807",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yap0py/claude_totally_sucks_with_new_guide_rails_in/",
+      "title": "Claude totally sucks with new guide rails in basic tasks like creating CV",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "9e3a67a7653e53af",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaozop/if_you_or_your_business_are_heavy_users_of_ai/",
+      "title": "If you or your business are heavy users of AI, this post will be a great help in cutting your costs.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "ec78d17632e685d6",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaot9g/i_built_claude_wrapped_with_claude_code_a/",
+      "title": "I built \"Claude Wrapped\" with Claude Code: a Spotify-Wrapped-style story of your year (or month) with Claude Code",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "1c912508b525ccfe",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaosqc/i_built_aigit_a_local_group_chat_where_claude/",
+      "title": "I built AIGIT: a local group chat where Claude Code, Codex, Orca, Pickle, and browser agents collaborate in one room",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "bffdf0b1f9bb3089",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaopmm/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "f7b387e4bf5dab9a",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaok4s/claude_mapped_cities_i_explored/",
+      "title": "Claude Mapped Cities I Explored",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "d53f7276b3aee62f",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaohog/discussion_hub_for_new_claude_incident_degraded/",
+      "title": "Discussion Hub for new Claude incident: Degraded performance on claude.ai and platform.claude.com on Dec 2, 2026",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "5a3dd2575eb86612",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaofyx/looking_for_some_western_ai_enterprise_users/",
+      "title": "Looking for some Western AI enterprise users",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "18f6e9e5bb47e40e",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaofd7/how_are_you_managing_larger_projects_with/",
+      "title": "How are you managing larger projects with multiple AI agents? I built my own system and want to know if it's useful to anyone else",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "6546a1b8e08b6aef",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yao7s6/help_with_essay/",
+      "title": "Help with essay",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "169c7648a067f79d",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yao6m6/claude_voice_for_practicing_speaking_a_foreign/",
+      "title": "claude voice for practicing speaking a foreign language",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 8,
+        "comments": 7
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "d6bbb74d156f1399",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yao0uj/claude_started_thinking_in_spanish/",
+      "title": "Claude started thinking in Spanish",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "4cc811e7219bdb0c",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yants2/if_i_had_to_learn_claude_again_from_zero_id_do/",
+      "title": "If I had to learn Claude again from zero, I'd do these 8 things in this order.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 23
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "ebecc5b9553d9f55",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yanpl3/claude_is_sabotaging/",
+      "title": "Claude is sabotaging",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "94ae31df642a2b49",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yanodt/i_audited_113_claude_code_sessions_and_cut_fixed/",
+      "title": "I audited 113 Claude Code sessions and cut fixed prefix tokens by ~94% (50k+ -> <3k) across 5 coding agents. Open-sourced the local control plane (zero-dep Node 24 + stdio SQLite FTS5 MCP).",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "ac1f54d686c4b805",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yannmy/built_a_free_windows_rightclick_menu_for_claude/",
+      "title": "Built a free Windows right-click menu for Claude Code and thought I'd share how I went about building it",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 3,
+        "comments": 5
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "64e7d88f36140239",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yanmg2/reminder_those_on_the_cvp_need_to_enabled/",
+      "title": "Reminder: Those on the CVP need to enabled non-phishable MFA by the 14th Dec",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "13eb14652d55baa5",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yanld1/anyone_else_gotten_a_message_like_this_first_time/",
+      "title": "Anyone else gotten a message like this? First time for me.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 11,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "b0f0aaf23335269e",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yan76e/i_gave_claude_code_a_voice_and_a_face_a_local/",
+      "title": "I gave Claude Code a voice and a face: a local, lip-syncing companion that tells you which session just finished",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "7aaa0dd120cbaab4",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yan6ev/i_built_aigit_a_local_group_chat_where_claude/",
+      "title": "I built AIGIT: a local group chat where Claude Code, Codex, Orca, Pickle, and browser agents collaborate in one room",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "36c622696e9c3d4a",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yan5qz/token_efficiency/",
+      "title": "Token Efficiency",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 22,
+        "comments": 25
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "e82d15146554f656",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yan3t2/need_advice/",
+      "title": "Need advice",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 6,
+        "comments": 14
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "febf455cd6ecc2ce",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yamxq2/looking_for_a_claude_pro_7day_guest_pass/",
+      "title": "Looking for a Claude Pro 7-Day Guest Pass 🙏",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "cda06358cc5bd8a6",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yamwa1/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "5f8e29e37a4e98a0",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yamp1l/cant_afford_claude/",
+      "title": "Can’t afford Claude?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "5a1bc7ea0e72e008",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yamnk8/claude_code_v21334_autocompact_now_defaults_to/",
+      "title": "Claude Code v2.1.334 Autocompact now defaults to 400k tokens (~40% context window)",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 22,
+        "comments": 55
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "245db361a8d1f8af",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yam7s7/i_shared_screenshots_of_my_application_with/",
+      "title": "I shared screenshots of my application with Claude, and it understood way more than I expected!",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2,
+        "comments": 8
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "49defaa5918e3bc8",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yalzqz/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "47ade7e5a6a85b1e",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaltwz/i_will_be_trying_out_claude_when_chatgpt_retires/",
+      "title": "I will be trying out Claude when ChatGPT retires Standard Voice on Dec 11.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "8dacb04dacb9dfa8",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaloh0/access_second_brain_from_anywhere/",
+      "title": "Access Second Brain from Anywhere",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 20
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "62b82c0049e2da63",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaline/what_are_your_thoughts_on_personal_finance/",
+      "title": "What are your thoughts on Personal Finance?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 14
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "3ef1bdbb5d5e01c8",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yalhj9/2_plugins_pour_claude_code_pour_économiser_son/",
+      "title": "2 plugins pour Claude Code pour économiser son utilisation : context-relay et auto-modele",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "f0e174400ac02cba",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yalgp3/claude_code/",
+      "title": "Claude Code",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "22fac295d474e290",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yalg9j/removed_by_moderator/",
+      "title": "[ Removed by moderator ]",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "49f191952f8267ae",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yalech/one_llm_in_our_research_pipeline_was_silently/",
+      "title": "one llm in our research pipeline was silently stopping at 25k characters while still returning a success status",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 7
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "7e1c140a3f99032c",
+      "url": "https://emreaydinceren.github.io/Agency.Huddle/",
+      "title": "I got tired of being my agents' memory, so I built an open-source app where Claude Code agents work as a team and keep what they learn as Markdown",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "d3bdeb16fa6ac56f",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yal7tl/anyone_use_claude_duet_on_grapheneos/",
+      "title": "Anyone use Claude duet on grapheneos?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "54064449ac369ab2",
+      "url": "https://www.youtube.com/watch?v=hV1sdLJydtc&t",
+      "title": "I'm a solar installer, not a developer. I built our whole company platform with a team of Claude Code agents. Here's a 3D look inside the AI assistant it runs",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 0,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "6a6f69d2128e7898",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaky0p/dpad_a_terminal_ui_for_docker_and_compose_built/",
+      "title": "dpad: a terminal UI for Docker and Compose, built with Claude Code",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "858f22afa41af876",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaij2l/i_made_a_game_using_claude_as_a_solo_dev_it_will/",
+      "title": "I made a game using Claude as a solo dev. It will be released on steam in 3 days and I've started it around 1.5 month ago. It was all done afterhours after my regular job. It was such a cool experience. If you have any questions please ask them below.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1,
+        "comments": 2
+      },
+      "verdict": "drop",
+      "reason": "low-engagement"
+    },
+    {
+      "id": "4c2c7dfad467dffb",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "sources": [
+        "anthropic-news",
+        "hacker-news"
+      ],
+      "tier": 1,
+      "engagement": {
+        "points": 53,
+        "comments": 6
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "4c2c7dfad467dffb",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backing US government guidance to migrate to NIST post-quantum cryptography standards quickly. No technical details of any new attack.",
+        "whyItMatters": "Policy and cryptography news outside Claude Code and agentic coding practice; the reader does not track it.",
+        "confidence": "high"
+      },
+      "final": 0.7
+    },
+    {
+      "id": "7e66f6f126e06ba3",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "sources": [
+        "latent-space"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "7e66f6f126e06ba3",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [
+          "superlatives_without_evidence",
+          "engagement_bait"
+        ],
+        "category": "opinion",
+        "summary": "Newsletter recap of an alleged NSA post-quantum cryptography advisory, rumors of a frontier-lab cryptography breakthrough, and a bundle of OpenAI, Z.ai and partner announcements. It mostly relays rumor and hype and gives no verifiable method.",
+        "whyItMatters": "Mostly security-policy hype and rumor; the coding-agent items are too thin to act on.",
+        "confidence": "medium"
+      },
+      "final": 0
+    },
+    {
+      "id": "a0f33f9ccf8ec137",
+      "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "sources": [
+        "latent-space"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "a0f33f9ccf8ec137",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Podcast on whether LLMs can learn experiment design before biology, with Octant's CEO on virtual cells, SwabSeq and lab tooling for drug discovery. Audio and transcript only.",
+        "whyItMatters": "Drug discovery and wet-lab AI are outside the reader's software stack and agent-tooling interests.",
+        "confidence": "medium"
+      },
+      "final": 1
+    },
+    {
+      "id": "e9671fe753bf9b1e",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yarahn/my_claude_message_history_accidentally_mapped_my/",
+      "title": "My Claude message history accidentally mapped my sleep cycle",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1556,
+        "comments": 147
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "e9671fe753bf9b1e",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Personal anecdote that a chart of Claude message timestamps suggests a roughly 25-hour sleep cycle. Comments discuss circadian drift and a sleep disorder.",
+        "whyItMatters": "Personal health anecdote with no link to coding agents or Claude Code.",
+        "confidence": "high"
+      },
+      "final": 0
+    },
+    {
+      "id": "76a44a26a9f16e40",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yax9xv/claude_diagnosed_a_problem_with_my_car_from_a_2/",
+      "title": "Claude diagnosed a problem with my car from a 2 minute sound recording.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1267,
+        "comments": 129
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "76a44a26a9f16e40",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "User reports Claude diagnosing a car fault from a two-minute audio recording. Comments share home-repair anecdotes.",
+        "whyItMatters": "Consumer anecdotes about car and home repair are unrelated to the reader's engineering work.",
+        "confidence": "high"
+      },
+      "final": 0
+    },
+    {
+      "id": "89948834ef1a07fa",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 704,
+        "comments": 451
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "89948834ef1a07fa",
+        "relevance": 0,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Essay arguing labs should not use unreleased internal models to build successors until they have been public for 90 days. Commenters debate regulation and architecture disclosure. Policy opinion only.",
+        "whyItMatters": "Policy and regulation debate on AI labs; the reader explicitly does not follow this topic.",
+        "confidence": "high"
+      },
+      "final": 0.8
+    },
+    {
+      "id": "fc4463e50817e94e",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb9bwo/breaking_an_internal_claude_model_at_anthropic/",
+      "title": "🚨 BREAKING: An internal Claude model at Anthropic solved the 1930sInvariant Subspace Problem on Hilbert space I2, constructing a counterexample operator formalized inLean 4.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1095,
+        "comments": 385
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "fc4463e50817e94e",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [
+          "engagement_bait",
+          "unverified_benchmark"
+        ],
+        "category": "opinion",
+        "summary": "Title-only Reddit post claiming an internal Anthropic model solved the Invariant Subspace Problem with a Lean 4 formalized counterexample. No link, paper or excerpt is included to verify the claim.",
+        "whyItMatters": "Unverified math claim with no artifact; nothing here is actionable for coding-agent work.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "e1c811eccdb3e3f8",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yatz7v/has_anyone_actually_built_something_with_claude/",
+      "title": "Has anyone actually built something with Claude that now earns them a nice bit of extra cash every month?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 559,
+        "comments": 538
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "e1c811eccdb3e3f8",
+        "relevance": 1,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [
+          "engagement_bait"
+        ],
+        "category": "opinion",
+        "summary": "Reddit thread asking whether anyone earns money with Claude. Replies are anecdotes about freelance web work and retainers, plus a joke. No workflow or measured results.",
+        "whyItMatters": "Side-income anecdotes offer no technique or evidence for agentic coding practice.",
+        "confidence": "medium"
+      },
+      "final": 0
+    },
+    {
+      "id": "d89e1417f1bf31c8",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb3yl0/please_please_tell_me_we_are_not_back_to_opus_50/",
+      "title": "Please, PLEASE tell me we are not back to Opus 5.0 days",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 436,
+        "comments": 213
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "d89e1417f1bf31c8",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Venting thread about Claude model quality degrading (verbosity, skimming codebases, not reviewing code). Anecdotal, no measurements or config.",
+        "whyItMatters": "Anecdotal complaints about model laziness; no reproducible detail or fix for Claude Code workflows.",
+        "confidence": "medium"
+      },
+      "final": 0
+    },
+    {
+      "id": "c98f37a624167a25",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yatoz8/anthropic_ceo_dario_amodei_says_we_need_to_slow/",
+      "title": "Anthropic CEO Dario Amodei says \"we need to slow the pace of AI\". $ANT adds over $250,000,000,000 in past 24 hours",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 374,
+        "comments": 14
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "c98f37a624167a25",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [
+          "engagement_bait"
+        ],
+        "category": "opinion",
+        "summary": "Headline-only post about an Anthropic CEO quote and stock move. Finance and policy news.",
+        "whyItMatters": "Funding and market news the reader explicitly does not follow.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "d8ccef32136034f0",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybfsqc/claude_found_my_moms_missing_father/",
+      "title": "Claude found my mom's missing father.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 242,
+        "comments": 22
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "d8ccef32136034f0",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Personal genealogy anecdote using Claude for research, with comments on record-access limits. Not about coding practice.",
+        "whyItMatters": "Personal story unrelated to Claude Code or engineering workflows.",
+        "confidence": "medium"
+      },
+      "final": 0
+    },
+    {
+      "id": "09f4a697b37dc41d",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yalf0y/never_had_claude_call_me_bro_before/",
+      "title": "Never had Claude call me Bro before",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 221,
+        "comments": 104
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "09f4a697b37dc41d",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Light humor post about Claude using casual language, with joke comments.",
+        "whyItMatters": "Entertainment only; no technical content.",
+        "confidence": "medium"
+      },
+      "final": 0
+    },
+    {
+      "id": "7708716c48c5d907",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaq6uz/6_mcp_servers_worth_checking_out_if_you_use/",
+      "title": "6 MCP servers worth checking out if you use Claude Code",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 185,
+        "comments": 32
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "7708716c48c5d907",
+        "relevance": 2,
+        "novelty": 1,
+        "actionability": 2,
+        "evidence": 1,
+        "hypeFlags": [
+          "listicle"
+        ],
+        "category": "tool",
+        "summary": "List of six MCP servers for Claude Code (Serena, Codebase Memory, Chrome DevTools MCP, and others). Comments add a useful tip: attach Chrome DevTools to an existing debug port to keep logged-in sessions, and a real click tool beats evaluate_script clicks. Project-level .mcp.json reduces idle schema overhead.",
+        "whyItMatters": "Chrome DevTools port-attach tip and per-project .mcp.json scoping are concrete, applicable MCP config details.",
+        "tryThis": "Point chrome-devtools MCP at a debug port (9222) on your logged-in browser; scope MCP servers in project .mcp.json.",
+        "confidence": "medium"
+      },
+      "final": 3.7
+    },
+    {
+      "id": "dee0213793783721",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yazxsk/anthropic_employee_quits_with_a_warning_letter_to/",
+      "title": "Anthropic employee quits with a warning letter to his former colleagues: \"I worry that Anthropic's belief that it needs to stay ahead for the sake of AI safety has both accelerated the AI race and made it considerably harder to bring it under control.\"",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 166,
+        "comments": 94
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "dee0213793783721",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Quoted resignation letter from an Anthropic employee about safety and the AI race. Policy and company commentary.",
+        "whyItMatters": "Industry and policy commentary without agentic coding content.",
+        "confidence": "medium"
+      },
+      "final": 0
+    },
+    {
+      "id": "681271e6d64c0ed0",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybhi49/show_me_your_most_advanced_claude_build_i_think/",
+      "title": "Show me your most advanced Claude build: I think we're underestimating what it can do",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 129,
+        "comments": 169
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "681271e6d64c0ed0",
+        "relevance": 1,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [
+          "engagement_bait"
+        ],
+        "category": "opinion",
+        "summary": "Call for showcase builds of Claude projects with no concrete technique in the excerpt.",
+        "whyItMatters": "Open-ended prompt for showcases; no technique or evidence shown.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "59e3dd409301a9ce",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ybaywp/what_have_you_automated_in_your_personal_life/",
+      "title": "What have you automated in your personal life?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 118,
+        "comments": 66
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "59e3dd409301a9ce",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 1,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "workflow",
+        "summary": "Personal-life automation examples: a cash forecast from email statements, meal planning, email triage with drafts, and genealogy via Gramps. Mostly personal use cases with no setup details.",
+        "whyItMatters": "Personal automation ideas; little transferable to a large-codebase engineering workflow.",
+        "confidence": "medium"
+      },
+      "final": 2.7
+    },
+    {
+      "id": "37b46cbcc8514297",
+      "url": "https://whobackedschumer.com/",
+      "title": "I may have gotten so angry with Schumer getting elected and how opaque the vote was that I vibe coded a website to sort through what the public knows",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 117,
+        "comments": 25
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "37b46cbcc8514297",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Vibe-coded political website about a Senate leadership vote. Politics, no technical content.",
+        "whyItMatters": "Political news and a vibe-coded demo; the reader excludes both.",
+        "confidence": "medium"
+      },
+      "final": 0
+    },
+    {
+      "id": "93f84d0c2eec19d4",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yaqeie/the_eye_below/",
+      "title": "The Eye Below",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 82,
+        "comments": 21
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "93f84d0c2eec19d4",
+        "relevance": 1,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [
+          "self_promo_no_artifact"
+        ],
+        "category": "tool",
+        "summary": "One-shot Claude Code game built with ComfyUI and image models. Comments note playtesting gaps and default styling; no reusable technique described.",
+        "whyItMatters": "Vibe-coded demo without a reusable technique, which the reader excludes.",
+        "confidence": "medium"
+      },
+      "final": 0
+    },
+    {
+      "id": "04b21273109bcb50",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yb47pb/how_are_you_running_multiple_agents/",
+      "title": "How are you running multiple agents?",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 55,
+        "comments": 70
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "04b21273109bcb50",
+        "relevance": 2,
+        "novelty": 1,
+        "actionability": 1,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Reddit thread asking how people run many Claude agents at once. Top comments say to ask Claude for 10 subagents, and one commenter describes an orchestrator-plus-labs setup: one planning session briefs Docker-hosted worker sessions that each run about four subagents. No config, repo or measurements are shared.",
+        "whyItMatters": "The orchestrator-and-workers pattern is relevant to multi-repo work, but the thread gives no concrete config to reuse.",
+        "confidence": "medium"
+      },
+      "final": 4.3
+    },
+    {
+      "id": "fa678bd253184852",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice/commit/007b9df86b26991c9f5b78fee2927a6970e7d74e",
+      "title": "chore(badge): update claude-subagents.md to v2.1.334, Dec 02 2026 (+9 more)",
+      "sources": [
+        "claude-code-best-practice"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "fa678bd253184852",
+        "relevance": 2,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Automated changelog commits from the same docs repo for Claude Code v2.1.334. Reports no new frontmatter fields or built-in commands, five recurring items on hold, and a Slack feature noted as retired and replaced by Claude Tag. Also contains star-count and badge bookkeeping.",
+        "whyItMatters": "Mostly sync noise; the only substantive item is the Slack retirement, which is marginal to the reader's work.",
+        "confidence": "medium"
+      },
+      "final": 3.5
+    },
+    {
+      "id": "97276f5c115fb4da",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "title": "v2.1.335",
+      "sources": [
+        "claude-code-releases"
+      ],
+      "tier": 1,
+      "engagement": {},
+      "verdict": "must",
+      "score": {
+        "id": "97276f5c115fb4da",
+        "relevance": 3,
+        "novelty": 3,
+        "actionability": 3,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Claude Code v2.1.335 changelog. Adds claude mcp add --web to register a remote MCP server as a claude.ai connector, a new Interrupt hook event that reports who stopped a turn, a plugin-list JSON field for org-required plugins, and an /claude-api harness-audit command. Also a hook path fix for ../ escapes, a Windows managed setting for Bash command splitting, and many bug fixes. Source is the official release notes.",
+        "whyItMatters": "Adds new hook events, MCP connector flags and managed settings that directly change how multi-repo Claude Code setups are configured.",
+        "tryThis": "Run claude mcp add --web to attach a remote MCP server as a claude.ai connector.",
+        "confidence": "high"
+      },
+      "final": 9.3
+    },
+    {
+      "id": "896c9d39300eb379",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "title": "How Ramp builds with AI",
+      "sources": [
+        "pragmatic-engineer"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "896c9d39300eb379",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "workflow",
+        "summary": "Podcast with Ramp's CTO and Head of Applied AI on their internal coding agent Inspect, its AI code review (Review Buddy and Stamp Buddy), and model routing. Reported details include merging 100-300 PRs a month, using lab flex tiers that are about half price off-peak, and avoiding fine-tuning. Mostly anecdotal, with no measured comparisons.",
+        "whyItMatters": "Concrete practitioner patterns for agent code review and cost routing at scale, though few are reproducible from the talk alone.",
+        "confidence": "medium"
+      },
+      "final": 6.8
+    },
+    {
+      "id": "4297a159e5a1fbeb",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yamzn7/after_seven_months_running_a_team_of_role_bots_i/",
+      "title": "After seven months running a team of role bots, I moved to one agent per area with skills because thats the direction the industry is moving to.",
+      "sources": [
+        "r-claudeai"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 51,
+        "comments": 27
+      },
+      "verdict": "skim",
+      "score": {
+        "id": "4297a159e5a1fbeb",
+        "relevance": 3,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Author ran seven months of role-based bots (coder, repair, coordinator, per-subject) and then switched to one agent per area using skills. Reports handoff context loss, bots conflicting, and high maintenance. Cites an Amazon study of 13 enterprise procedures where coordinated multi-agent designs used 1.4 to 4.7 times the tokens. Details of the setup are thin in the excerpt.",
+        "whyItMatters": "Gives a measured token-cost argument against multi-agent orchestration, which bears directly on the reader's subagent and skills setup.",
+        "confidence": "medium"
+      },
+      "final": 6.8
+    },
+    {
+      "id": "820f8b785862d01f",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice/commit/4fdd99e5ddffce5b228c4baf7facd09511b14981",
+      "title": "chore(subagents-badge): update Last Updated badge to Dec 03, 2026 v2.… (+9 more)",
+      "sources": [
+        "claude-code-best-practice"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "820f8b785862d01f",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Automated commit log from a Claude Code best-practice docs repo tracking drift against Claude Code v2.1.335. Notes a new /access command (Cyber Verification Program), a changed /mcp argument syntax, /desktop platform support for ARM Windows and Linux, and a few frontmatter items on hold. Mostly bookkeeping with no explanation of behavior.",
+        "whyItMatters": "The /mcp argument change and new /access command are small but concrete CLI changes the reader may want to check.",
+        "confidence": "medium"
+      },
+      "final": 5.2
+    }
+  ]
+}
