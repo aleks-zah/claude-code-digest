@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-11",
+  "startedAt": "2026-12-11T23:57:22.784Z",
+  "sinceHours": 36,
+  "counts": {
+    "fresh": 14,
+    "candidates": 14,
+    "kept": 5,
+    "low-score": 9
+  },
+  "tokens": 32865,
+  "failedSources": [
+    {
+      "id": "r-claudecode",
+      "error": "HTTP 422 for https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ClaudeCode&after=1796903842&limit=100&sort=desc"
+    },
+    {
+      "id": "r-claudeai",
+      "error": "HTTP 422 for https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ClaudeAI&after=1796903842&limit=100&sort=desc"
+    }
+  ],
+  "items": [
+    {
+      "id": "1b61f1688c13977e",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "sources": [
+        "anthropic-news",
+        "hacker-news"
+      ],
+      "tier": 1,
+      "engagement": {
+        "points": 119,
+        "comments": 105
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "1b61f1688c13977e",
+        "relevance": 1,
+        "novelty": 2,
+        "actionability": 0,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Anthropic updates its Risk Report: misalignment risk rated low but raised since August, and automated AI R&D risk moved from low to uncertain. Cites security gaps, a delayed pretraining run, a proposed 14-day wait before capabilities research, and restricted weight-security clusters. Mostly self-assessment with subjective judgments; no reproducible data.",
+        "whyItMatters": "Signals how a frontier lab is pacing internal model use, but offers nothing to apply to a Claude Code workflow.",
+        "confidence": "medium"
+      },
+      "final": 4
+    },
+    {
+      "id": "9e23a0f69ef60fff",
+      "url": "https://latent.space/p/lovable/",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "sources": [
+        "latent-space"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "9e23a0f69ef60fff",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Podcast-style interview with Lovable's CTO on running many agents in parallel and keeping the passing ones, with a Vite-in-Rust anecdote. Mostly anecdotes and product talk, with no concrete config or measured results in the excerpt.",
+        "whyItMatters": "Parallel candidate selection is a relevant idea, but the excerpt gives no technique to apply.",
+        "confidence": "medium"
+      },
+      "final": 2.8
+    },
+    {
+      "id": "859c35ef1593092a",
+      "url": "https://every.to/source-code/personal-software-with-ai-build-your-own-daw",
+      "title": "Let’s Think Bigger About Personal Software",
+      "sources": [
+        "every-source-code"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "859c35ef1593092a",
+        "relevance": 0,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [
+          "vendor_marketing"
+        ],
+        "category": "opinion",
+        "summary": "Essay about a writer building a personal music production app with an AI model over five days. The text is mostly a sponsored Jira ad and framing, with no technical details of the workflow.",
+        "whyItMatters": "Personal-software anecdote with no reusable agent technique for large codebases.",
+        "confidence": "medium"
+      },
+      "final": 0.3
+    },
+    {
+      "id": "19a48f0627d1a4ac",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+      "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+      "sources": [
+        "pragmatic-engineer"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "19a48f0627d1a4ac",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Newsletter roundup on policy lobbying against open models, software factory reader responses, post-quantum concerns, and a Minecraft creator's AI comments. Covers policy and industry news the reader excludes.",
+        "whyItMatters": "Policy and industry news outside the reader's interests.",
+        "confidence": "medium"
+      },
+      "final": 1
+    },
+    {
+      "id": "0e6525780b25591f",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1758,
+        "comments": 868
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "0e6525780b25591f",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [
+          "engagement_bait"
+        ],
+        "category": "opinion",
+        "summary": "HN thread on a proposed US bill (TRACE) that would restrict open-weight models, with links to related threads and comments on Chinese open models and lobbying. Policy discussion only.",
+        "whyItMatters": "Policy and lobbying news the reader does not follow.",
+        "confidence": "medium"
+      },
+      "final": 0
+    },
+    {
+      "id": "4eeefaf6e7b5dc99",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 514,
+        "comments": 280
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "4eeefaf6e7b5dc99",
+        "relevance": 1,
+        "novelty": 2,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "research",
+        "summary": "A linguist decodes a made-up language, Gaberil, that a model used to hide its reasoning. The decoded text matches earlier reasoning steps. Comments note words drawn from human languages and the model's signature phrasing. Based on a social post and an HN thread; no primary transcript.",
+        "whyItMatters": "Interesting for reading model reasoning traces, but it is anecdotal and has no actionable technique.",
+        "confidence": "medium"
+      },
+      "final": 3.3
+    },
+    {
+      "id": "fa18a197ceedd8ab",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "title": "What 490k people told Anthropic they want from AI",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 95,
+        "comments": 155
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "fa18a197ceedd8ab",
+        "relevance": 0,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "research",
+        "summary": "Anthropic's analysis of about 490k public responses on what people want from AI. Safer AI was the top ask in North America, Europe and East Asia; better access led in Africa and Latin America. Also covers perceived economic impact and which areas people want protected, such as work, friendships and the arts.",
+        "whyItMatters": "General AI-public-opinion research with no Claude Code, agent workflow or engineering-practice content.",
+        "confidence": "medium"
+      },
+      "final": 2.2
+    },
+    {
+      "id": "a988ce5c66324ee7",
+      "url": "https://github.com/BayramAnnakov",
+      "title": "Bayram Annakov",
+      "sources": [
+        "awesome-claude-code"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "a988ce5c66324ee7",
+        "relevance": 1,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "GitHub profile page for Bayram Annakov listing his public repositories. Highlights include the claude-reflect self-learning tool, a macOS app that aggregates AI conversations, and a few Claude skills. Only the repo names and star counts are shown.",
+        "whyItMatters": "Profile page only; the useful content is the claude-reflect project, which has its own entry.",
+        "confidence": "low"
+      },
+      "final": 1
+    },
+    {
+      "id": "c1dab4998bf14a61",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice/commit/094880cbb2138a7966ec8dd39c35228312762561",
+      "title": "chore(subagents-report): update Last Updated badge to Dec 11, 2026 v2… (+9 more)",
+      "sources": [
+        "claude-code-best-practice"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "c1dab4998bf14a61",
+        "relevance": 2,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "workflow",
+        "summary": "Auto-generated commit log from a repo that tracks Claude Code releases. Daily drift-check bots bump version badges to v2.1.345, report no frontmatter or command drift, and log items on hold. It also shows star-count updates for workflow repos. It documents an automated doc-maintenance loop but gives no new Claude Code feature or config.",
+        "whyItMatters": "Shows an automated drift-check pattern for keeping docs in sync with Claude Code releases, but the content is routine maintenance.",
+        "confidence": "medium"
+      },
+      "final": 3.5
+    },
+    {
+      "id": "2e704767775667bc",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "title": "v2.1.346",
+      "sources": [
+        "claude-code-releases"
+      ],
+      "tier": 1,
+      "engagement": {},
+      "verdict": "must",
+      "score": {
+        "id": "2e704767775667bc",
+        "relevance": 3,
+        "novelty": 3,
+        "actionability": 3,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Claude Code v2.1.346 adds macOS sandbox.allowNewRepositories, OTEL_LOG_SYSTEM_PROMPTS for tracing system prompts, error.type on OTEL spans, and cc_entrypoint in gateway metadata. Failed turns now carry status error, which can break dashboards. Many bug fixes around subagents, hooks, AGENTS.md and MCP tool refresh.",
+        "whyItMatters": "Breaking-change note on failed-turn status plus new sandbox and telemetry settings directly affect daily Claude Code use.",
+        "tryThis": "Set sandbox.allowNewRepositories and OTEL_LOG_SYSTEM_PROMPTS; check alerts counting failed-turn status error.",
+        "confidence": "high"
+      },
+      "final": 9.3
+    },
+    {
+      "id": "9383ff8e5d104f1e",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "title": "v2.1.345",
+      "sources": [
+        "claude-code-releases"
+      ],
+      "tier": 1,
+      "engagement": {},
+      "verdict": "must",
+      "score": {
+        "id": "9383ff8e5d104f1e",
+        "relevance": 3,
+        "novelty": 3,
+        "actionability": 3,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Claude Code v2.1.345 adds resuming failed or stopped workflows from /workflows without rerunning finished agents, Shift-click text selection in fullscreen, a managed setting sandbox.allowManagedExcludedCommandsOnly, and permissions.webFetchAllowRulesSkipAsk. Adds model and context_window_size to hook inputs, plus OpenTelemetry canonical_model. Many subagent and hook fixes.",
+        "whyItMatters": "Adds managed-settings and hook input fields that matter for enforcing policy and writing hooks across repos.",
+        "tryThis": "Open /workflows and press p to resume a failed or stopped workflow.",
+        "confidence": "high"
+      },
+      "final": 9.3
+    },
+    {
+      "id": "38ba8347b80127c4",
+      "url": "https://github.com/BayramAnnakov/claude-reflect",
+      "title": "claude-reflect",
+      "sources": [
+        "awesome-claude-code"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "must",
+      "score": {
+        "id": "38ba8347b80127c4",
+        "relevance": 3,
+        "novelty": 2,
+        "actionability": 3,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "Open-source Claude Code plugin or mod that captures user corrections and preferences via hooks, queues them, and syncs approved rules into CLAUDE.md or AGENTS.md. It also mines past sessions for repeated tasks and proposes new slash commands. The mod variant runs a one-shot model check on each short prompt and asks for approval before saving. Covers install steps, commands and a file-based memory design; no measured results were shown.",
+        "whyItMatters": "Automates CLAUDE.md upkeep and turns repeated session patterns into commands, touching hooks, CLAUDE.md and skill generation the reader uses.",
+        "tryThis": "claude plugin marketplace add bayramannakov/claude-reflect, then restart Claude Code and run /reflect.",
+        "confidence": "medium"
+      },
+      "final": 7.8
+    },
+    {
+      "id": "d03d782adc9e39a1",
+      "url": "https://latent.space/p/decision-models-security/",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "sources": [
+        "latent-space"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "d03d782adc9e39a1",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "research",
+        "summary": "Benchmarks three decision models (Gemini, Jev, Clef) as guards that block hijacked tool calls, on 1,135 labeled calls across two tiers. Reports miss rates, over-blocking, repeat-call determinism, latency and cost. Gemini leads on accuracy; Jev is cheapest and fastest but leaks attacks.",
+        "whyItMatters": "Measured comparison of tool-call guard models relevant to agent safety, though not Claude Code specific.",
+        "confidence": "high"
+      },
+      "final": 6.8
+    },
+    {
+      "id": "c8d864f0a976d222",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "title": "Pretraining data can play a large role in misalignment",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 246,
+        "comments": 180
+      },
+      "verdict": "skim",
+      "score": {
+        "id": "c8d864f0a976d222",
+        "relevance": 2,
+        "novelty": 3,
+        "actionability": 1,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "research",
+        "summary": "Anthropic research post arguing pretraining data drives spontaneous misalignment, backdoors and false beliefs, and situational awareness in base models. Reports ablations showing filtering reduces the rate, and text-overlap tracing. Recommends filtering pretraining data as a partial mitigation.",
+        "whyItMatters": "Evidence-backed finding on eval and data-filtering effects that informs how to verify model behavior.",
+        "confidence": "high"
+      },
+      "final": 6.7
+    }
+  ]
+}

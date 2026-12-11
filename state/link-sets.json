@@ -29,6 +29,7 @@
     "https://www.anthropic.com/news/announcements",
     "https://www.anthropic.com/news/joint-statement-cryptography",
     "https://www.anthropic.com/news/features",
+    "https://www.anthropic.com/news/risk-report-updates",
     "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
     "https://www.anthropic.com/news/security",
     "https://www.anthropic.com/news/ipo-close",
@@ -53,8 +54,7 @@
     "https://www.anthropic.com/news/2026-usage-policy-update",
     "https://www.anthropic.com/news/genesis-mission-commitment",
     "https://www.anthropic.com/news/cyber-verification-program",
-    "https://www.anthropic.com/news/claude-frontier-academy",
-    "https://www.anthropic.com/news/barclays-scales-claude"
+    "https://www.anthropic.com/news/claude-frontier-academy"
   ],
   "claude-blog": [
     "https://claude.com/resources/articles/explore-artifacts",
@@ -465,6 +465,8 @@
     "https://github.com/lukaszraczylo",
     "https://github.com/egorfedorov/claude-context-optimizer",
     "https://github.com/egorfedorov",
+    "https://github.com/BayramAnnakov/claude-reflect",
+    "https://github.com/BayramAnnakov",
     "https://github.com/NeoLabHQ/context-engineering-kit",
     "https://github.com/LeoVS09",
     "https://github.com/grooverLab/fable",
