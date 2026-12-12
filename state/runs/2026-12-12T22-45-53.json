@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-12",
+  "startedAt": "2026-12-12T22:45:53.044Z",
+  "sinceHours": 36,
+  "counts": {
+    "fresh": 8,
+    "candidates": 8,
+    "kept": 3,
+    "low-score": 5
+  },
+  "tokens": 24338,
+  "failedSources": [
+    {
+      "id": "r-claudecode",
+      "error": "HTTP 422 for https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ClaudeCode&after=1796985953&limit=100&sort=desc"
+    },
+    {
+      "id": "r-claudeai",
+      "error": "HTTP 422 for https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ClaudeAI&after=1796985953&limit=100&sort=desc&before=1797091723"
+    }
+  ],
+  "items": [
+    {
+      "id": "4f1ed4e7db7bfd1e",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "sources": [
+        "latent-space"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "4f1ed4e7db7bfd1e",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 1,
+        "hypeFlags": [
+          "vendor_marketing"
+        ],
+        "category": "release",
+        "summary": "Newsletter recap of OpenAI's GPT-6.3 Astra launch: lower cost per task, native audio and video input, and a 24-hour persistent mode that replaces effort levels. Most numbers are vendor-reported; a few come from Artificial Analysis and Vals. Mixed reviews, with some regressions such as higher hallucination rate.",
+        "whyItMatters": "Persistent mode replacing effort levels and the cost-per-task gap vs Claude are relevant to choosing a coding model, though the evidence is mostly vendor-reported.",
+        "confidence": "medium"
+      },
+      "final": 4.7
+    },
+    {
+      "id": "240177be74fdc221",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "sources": [
+        "latent-space"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "240177be74fdc221",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Policy roundup on the proposed TRACE Act and SAFE AI Act, which would require identity verification for downloading or uploading open-weight models and impose derivative-model liability. Also covers open-weight advocacy and frontier safety and cryptanalysis items.",
+        "whyItMatters": "Funding, lawsuits and policy news are outside this reader's interests.",
+        "confidence": "medium"
+      },
+      "final": 1.7
+    },
+    {
+      "id": "fe0f06fa7f9ea47a",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 76,
+        "comments": 105
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "fe0f06fa7f9ea47a",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "HN thread asking why Anthropic does not ship a software factory product. Commenters argue Anthropic focuses on model capability over harness work, and that labs may avoid proving AI can replace developers. No concrete tooling is described.",
+        "whyItMatters": "Speculative discussion of product strategy with no technique the reader can apply.",
+        "confidence": "medium"
+      },
+      "final": 1.8
+    },
+    {
+      "id": "27a11defed6fc936",
+      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 58,
+        "comments": 40
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "27a11defed6fc936",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "News piece on Anthropic and OpenAI employees buying doomsday compounds after IPO wealth gains, with real estate agent quotes. HN comments are personal reactions. Nothing technical.",
+        "whyItMatters": "Wealth and real estate news falls outside the reader's interests.",
+        "confidence": "high"
+      },
+      "final": 0.7
+    },
+    {
+      "id": "597a3945e8e39ab5",
+      "url": "https://github.com/samber",
+      "title": "Samuel Berthe",
+      "sources": [
+        "awesome-claude-code"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "597a3945e8e39ab5",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Author bio for Samuel Berthe, covering his Go libraries, slog handlers, meetup work and sponsorship request. Lists his libraries and AI tooling repos without technical detail about the skills.",
+        "whyItMatters": "Biographical content with no technique to apply; the linked repos are covered by a separate item.",
+        "confidence": "high"
+      },
+      "final": 0
+    },
+    {
+      "id": "359b263dfdb84322",
+      "url": "https://github.com/obra/superpowers/releases/tag/v7.1.0",
+      "title": "v7.1.0",
+      "sources": [
+        "superpowers-releases"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "must",
+      "score": {
+        "id": "359b263dfdb84322",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 2,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Superpowers v7.1.0 changes brainstorming to ask fewer questions and allow design approval in one reply. It adds worktree safety checks and stops agents from deleting uncommitted files. Some fixes cite measured Cursor CLI test runs, such as 24 of 24 deletions dropping to zero.",
+        "whyItMatters": "Concrete agent-workflow guardrails for worktrees and branch handling, with before-and-after run counts that show the failure modes.",
+        "tryThis": "When giving a plan, say explicitly if the agent may commit directly to main.",
+        "confidence": "medium"
+      },
+      "final": 7.7
+    },
+    {
+      "id": "e3bfd787e68c964f",
+      "url": "https://github.com/samber/cc-skills-golang",
+      "title": "Golang specialist",
+      "sources": [
+        "awesome-claude-code"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "must",
+      "score": {
+        "id": "e3bfd787e68c964f",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 3,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "A collection of Go agent skills covering style, errors, concurrency, testing, performance, security and libraries, loaded on demand. Each skill has an eval suite with published results and token costs, including description and SKILL.md sizes. Installs work across Claude Code, Codex, Cursor and others.",
+        "whyItMatters": "Directly matches the reader's Go stack and offers measured skill token costs and eval suites worth borrowing as a pattern.",
+        "tryThis": "npx skills add https://github.com/samber/cc-skills-golang --skill golang-testing",
+        "confidence": "medium"
+      },
+      "final": 7.5
+    },
+    {
+      "id": "bf2889a92a67d1f5",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice/commit/7b0488175d31b1dbaf47789a43def11bf4d28b5c",
+      "title": "chore(badge): update Last Updated badge to Dec 12, 2026 v2.1.346 (+9 more)",
+      "sources": [
+        "claude-code-best-practice"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "must",
+      "score": {
+        "id": "bf2889a92a67d1f5",
+        "relevance": 3,
+        "novelty": 2,
+        "actionability": 2,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Automated drift-check commits tracking Claude Code v2.1.345 and v2.1.346. They record the /release-notes command renamed to /changelog and a new bundled eval-builder skill that tests /code-review on past bugs and tunes REVIEW.md. Some docs items remain on hold.",
+        "whyItMatters": "Surfaces a command rename and a new bundled eval skill for Claude Code, though the source is a repo changelog rather than release notes.",
+        "tryThis": "Run /changelog on v2.1.346 and try the bundled eval-builder skill.",
+        "confidence": "medium"
+      },
+      "final": 7
+    }
+  ]
+}
