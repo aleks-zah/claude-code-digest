@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-16",
+  "startedAt": "2026-12-16T17:37:41.711Z",
+  "sinceHours": 36,
+  "counts": {
+    "fresh": 5,
+    "candidates": 5,
+    "kept": 2,
+    "low-score": 3
+  },
+  "tokens": 14135,
+  "failedSources": [
+    {
+      "id": "r-claudecode",
+      "error": "HTTP 422 for https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ClaudeCode&after=1797313061&limit=100&sort=desc&before=1797322296"
+    },
+    {
+      "id": "r-claudeai",
+      "error": "HTTP 422 for https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ClaudeAI&after=1797313061&limit=100&sort=desc&before=1797396110"
+    }
+  ],
+  "items": [
+    {
+      "id": "3c56acb3e5a00742",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "sources": [
+        "anthropic-news"
+      ],
+      "tier": 1,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "3c56acb3e5a00742",
+        "relevance": 1,
+        "novelty": 2,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [
+          "vendor_marketing"
+        ],
+        "category": "release",
+        "summary": "Anthropic and Arm announce progress on the Model Hardware Standard (MHS), a research-preview spec letting AI agents safely operate physical devices, from sensors to robots. Partners named include Infineon, NXP, Universal Robots, AWS Strands and Oracle. Anthropic plans to open-source the standard.",
+        "whyItMatters": "Mostly physical-device robotics news; only tangentially relevant to Claude Code or coding-agent workflows in a software stack.",
+        "confidence": "medium"
+      },
+      "final": 1.8
+    },
+    {
+      "id": "f37ec12bed0b7396",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "sources": [
+        "latent-space"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "f37ec12bed0b7396",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [
+          "unverified_benchmark"
+        ],
+        "category": "release",
+        "summary": "Newsletter roundup mixing a playful anecdote about one person reassembling shredded documents with a GPT-6.3 model, a history of jigsaw-solving research, and a batch of model launch summaries. The shredding claim rests on a single unverified report.",
+        "whyItMatters": "General AI model news and a single anecdote with no method; no bearing on Claude Code or agentic coding practice.",
+        "confidence": "medium"
+      },
+      "final": 0
+    },
+    {
+      "id": "351fca17f9e7b9af",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice/commit/cee187ab7d46154f86f301749adfafbfdb5cc6c4",
+      "title": "chore(badge): update Last Updated badge to Dec 16, 2026 v2.1.348 (+9 more)",
+      "sources": [
+        "claude-code-best-practice"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "351fca17f9e7b9af",
+        "relevance": 2,
+        "novelty": 1,
+        "actionability": 1,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Automated commit log from a Claude Code best-practice repo's daily drift check against v2.1.348. Reports a new /buddy virtual pet command, added --include-nits and --include-pre-existing flags to /review, and updated /plan and /design-login descriptions. Most items are on hold and no substantive changes are documented.",
+        "whyItMatters": "Surfaces new /review flags for Claude Code, though the source is an automated changelog with little detail on behavior.",
+        "tryThis": "Run /review with --include-nits or --include-pre-existing to check the new flag behavior.",
+        "confidence": "medium"
+      },
+      "final": 4.3
+    },
+    {
+      "id": "ca8f614380903adb",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 106,
+        "comments": 56
+      },
+      "verdict": "skim",
+      "score": {
+        "id": "ca8f614380903adb",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "research",
+        "summary": "HN thread on DeepSeek Flash's jump on the Artificial Analysis Coding Agent Index. Commenters point out the score depends on the harness, since one run lacks context compaction and about 41% of attempts exhausted the 1M-token window. They argue compaction should count, and ask whether the harness changes results.",
+        "whyItMatters": "Shows how harness and context-compaction choices can swing coding-agent benchmark scores, which matters when judging agent comparisons.",
+        "confidence": "medium"
+      },
+      "final": 5.8
+    },
+    {
+      "id": "691cda6ef4b472a7",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "title": "Building AI agents with Angie Jones",
+      "sources": [
+        "pragmatic-engineer"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "691cda6ef4b472a7",
+        "relevance": 2,
+        "novelty": 1,
+        "actionability": 1,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Podcast interview with Angie Jones on why high AI adoption at Block did not speed shipping. Covers her maturity model from autocomplete to agents shipping their own work, agentic primitives, skills versus AGENTS.md, and Goose combining unit tests with evals. Mostly anecdotal, with much of the text being sponsor copy.",
+        "whyItMatters": "Useful framing on evals alongside unit tests and skills versus AGENTS.md, though it is interview-level evidence rather than concrete config.",
+        "confidence": "medium"
+      },
+      "final": 5.3
+    }
+  ]
+}
