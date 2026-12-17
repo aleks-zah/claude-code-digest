@@ -58,13 +58,13 @@
     "https://www.anthropic.com/news/genesis-mission-commitment"
   ],
   "claude-blog": [
+    "https://claude.com/resources/articles/rss.xml",
     "https://claude.com/resources/articles/introducing-reseller-program",
     "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
     "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
     "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
     "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
-    "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
-    "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company"
+    "https://claude.com/resources/articles/jpmorganchase-expands-claude-code"
   ],
   "humanlayer": [
     "https://www.humanlayer.dev/blog/humanlayer-joins-factory",
