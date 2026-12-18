@@ -27,8 +27,8 @@
   ],
   "anthropic-news": [
     "https://www.anthropic.com/news/announcements",
-    "https://www.anthropic.com/news/joint-statement-cryptography",
     "https://www.anthropic.com/news/risk-report-updates",
+    "https://www.anthropic.com/news/joint-statement-cryptography",
     "https://www.anthropic.com/news/features",
     "https://www.anthropic.com/news/model-hardware-standard-arm",
     "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
@@ -54,12 +54,13 @@
     "https://www.anthropic.com/news/singapore-office-opening",
     "https://www.anthropic.com/news/distillation-defenses",
     "https://www.anthropic.com/news/anthropic-cyber-mission",
-    "https://www.anthropic.com/news/2026-usage-policy-update",
-    "https://www.anthropic.com/news/genesis-mission-commitment"
+    "https://www.anthropic.com/news/2026-usage-policy-update"
   ],
   "claude-blog": [
     "https://claude.com/resources/articles/rss.xml",
-    "https://claude.com/resources/articles/introducing-reseller-program",
+    "https://claude.com/resources/articles/talk-instead-of-type",
+    "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+    "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
     "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
     "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
     "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
