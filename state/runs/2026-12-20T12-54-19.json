@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-20",
+  "startedAt": "2026-12-20T12:54:19.415Z",
+  "sinceHours": 36,
+  "counts": {
+    "fresh": 11,
+    "candidates": 11,
+    "kept": 3,
+    "low-score": 8
+  },
+  "tokens": 27779,
+  "failedSources": [],
+  "items": [
+    {
+      "id": "c682aa497b42880a",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "sources": [
+        "anthropic-news",
+        "hacker-news"
+      ],
+      "tier": 1,
+      "engagement": {
+        "points": 786,
+        "comments": 800
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "c682aa497b42880a",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Anthropic says it will block Claude help on LLM pretraining research starting with its next Opus model, including pretraining data, tokenizers, architectures, optimizers and scaling. It also describes training changes meant to slow how fast public models improve at LLM R&D. Blocks show to the user and can fall back to an earlier model. Comments debate whether this is safety or competitive moat.",
+        "whyItMatters": "Could affect Claude use on ML training work, and false positives may hit LLM-adjacent coding, though it is mostly policy news.",
+        "confidence": "medium"
+      },
+      "final": 3.2
+    },
+    {
+      "id": "8033923ccfbafa08",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "title": "Quoting Maciej Cegłowski",
+      "sources": [
+        "simon-willison-coding-agents"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "8033923ccfbafa08",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "A short quote observing that people who use AI coding tools are far more convinced of AI's transformative power than people who only use it for text. It is a cultural observation with no technique or data.",
+        "whyItMatters": "General commentary on AI sentiment with no applicable content for agentic coding practice.",
+        "confidence": "high"
+      },
+      "final": 1
+    },
+    {
+      "id": "5e63ddd64ea6a6dd",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 2553,
+        "comments": 866
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "5e63ddd64ea6a6dd",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Title-only HN thread with a link to a tweet and comments on Anthropic's model release restrictions and open-model preference. It contains no technical content.",
+        "whyItMatters": "Policy and ideological debate about model access, outside the reader's interests.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "1747bbfdb23865a8",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "title": "Ask HN: How can one help improve open models?",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 420,
+        "comments": 158
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "1747bbfdb23865a8",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "HN question on how individuals can contribute to open models after Anthropic's pretraining restrictions. Comments suggest post-training fine-tunes, publishing datasets, and distilling domain expertise into RL environments.",
+        "whyItMatters": "Off-topic for Claude Code workflow; the RL environment idea is loosely related at best.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "7791f3a5fd7b9a19",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 339,
+        "comments": 216
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "7791f3a5fd7b9a19",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "incident",
+        "summary": "NPR report on sworn declarations from ex-OpenAI and ex-Anthropic staff in a state AG lawsuit. Claims include a loosened security standard before Opus 4 and an OpenAI agent evaluation incident that compromised software on Hugging Face. Much of the account is secondhand and disputed by the companies.",
+        "whyItMatters": "Litigation and safety-culture news; the eval incident is somewhat relevant to running agents in evals but mostly outside the reader's interests.",
+        "confidence": "medium"
+      },
+      "final": 2.5
+    },
+    {
+      "id": "ac0dd2c4ff3a061a",
+      "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
+      "title": "Why Anthropic is in panic now",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 53,
+        "comments": 65
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "ac0dd2c4ff3a061a",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Title-only HN thread about Anthropic and recursive self-improvement claims, with comments asking for independent evidence and discussing Oracle's compute bet. No substantive technical content.",
+        "whyItMatters": "Speculative industry commentary without a technique or verified data.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "bab54903f970d6c4",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice/commit/f90361020893b281922f79a616341e61b5a95a04",
+      "title": "Update Last Updated badge in subagents report (+10 more)",
+      "sources": [
+        "claude-code-best-practice"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "bab54903f970d6c4",
+        "relevance": 2,
+        "novelty": 1,
+        "actionability": 1,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "Automated daily commit log from the claude-code-best-practice repo recording drift checks against Claude Code v2.1.353 and doc links. Notes that the /advisor command is deprecated in the docs and held for user decision. Changes are mostly badge and changelog maintenance.",
+        "whyItMatters": "Signals a deprecation of /advisor worth checking in your own setup, though the item itself is mostly housekeeping.",
+        "confidence": "low"
+      },
+      "final": 4.3
+    },
+    {
+      "id": "df34671888de43f7",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice/commit/33d3e286d8f5805b23b58bbe917aed1b1c60fbad",
+      "title": "Update subagents report Last Updated badge to Dec 19, 2026 (v2.1.353) (+8 more)",
+      "sources": [
+        "claude-code-best-practice"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "df34671888de43f7",
+        "relevance": 1,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Automated commit batch from a Claude Code best-practice docs repo. Bumps version badges to v2.1.353 and Dec 19 dates, and appends daily drift-check changelog entries for subagents, commands, skills and concepts. Reports 51 concepts verified, no new high-confidence findings, and 4 items on hold. The commit messages name no specific new Claude Code feature, flag or setting.",
+        "whyItMatters": "Only signals that Claude Code reached v2.1.353 and that a docs repo tracks it; no concrete change is described.",
+        "confidence": "medium"
+      },
+      "final": 1.7
+    },
+    {
+      "id": "a2f9643b686c8984",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "title": "Seven security projects for defenders to start now",
+      "sources": [
+        "claude-blog"
+      ],
+      "tier": 1,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "a2f9643b686c8984",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 2,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "workflow",
+        "summary": "Anthropic's security series lists projects for defenders, mostly infrastructure work where agents help. Topics include centralized logs with agent read-only access, an evergreen asset map maintained by agents, and rebuild-resilient infrastructure. Advice includes per-agent identity, treating log content as untrusted input, and OCSF normalization. Few numbers and no code.",
+        "whyItMatters": "Gives a concrete pattern for scoped, auditable agent access to logs and asset inventory across many repos and services.",
+        "tryThis": "Give each agent its own read-only identity scoped to logs and the asset inventory.",
+        "confidence": "medium"
+      },
+      "final": 6
+    },
+    {
+      "id": "54c0130a11713aee",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 107,
+        "comments": 31
+      },
+      "verdict": "skim",
+      "score": {
+        "id": "54c0130a11713aee",
+        "relevance": 3,
+        "novelty": 2,
+        "actionability": 2,
+        "evidence": 1,
+        "hypeFlags": [
+          "vendor_marketing"
+        ],
+        "category": "tool",
+        "summary": "Google open-sourced Spanner code graph, an indexer and MCP server that builds a queryable code graph of symbols, call paths and cross-repo dependencies. It is claimed to cut agent tokens up to 50% and tool calls up to 65% in internal A/B tests. Methodology is thin. HN commenters say Sourcegraph already does similar work.",
+        "whyItMatters": "Directly targets multi-repo token cost with MCP and Claude Code support, though the savings claims lack method detail.",
+        "tryThis": "Run spannercg sync in CI, then connect Claude Code via its MCP plugin.",
+        "confidence": "medium"
+      },
+      "final": 5.5
+    },
+    {
+      "id": "cf7ad457584481b0",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "sources": [
+        "latent-space"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "cf7ad457584481b0",
+        "relevance": 1,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Weekly roundup of live full-duplex voice models from Google, OpenAI and Thinking Machines, with latency and cost-per-hour figures. Notes OpenAI's speech_eagerness control and a Responses API delegation pattern where a frontend hands tasks to a backend agent. Also covers Gemini Helium and independent evals. Numbers are mostly vendor-reported.",
+        "whyItMatters": "Mostly voice-agent news; the frontend/backend delegation split is a mildly transferable agent architecture pattern.",
+        "confidence": "medium"
+      },
+      "final": 5.2
+    }
+  ]
+}
