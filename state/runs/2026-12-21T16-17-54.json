@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-21",
+  "startedAt": "2026-12-21T16:17:54.389Z",
+  "sinceHours": 36,
+  "counts": {
+    "fresh": 12,
+    "candidates": 12,
+    "kept": 0,
+    "low-score": 12
+  },
+  "tokens": 23268,
+  "failedSources": [],
+  "items": [
+    {
+      "id": "7eca088c428ad4ed",
+      "url": "https://latent.space/p/yc-ai/",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "sources": [
+        "latent-space"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "7eca088c428ad4ed",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Podcast interview with YC partner Jared Friedman on how AI coding changed Y Combinator internally: a 4M-line codebase, partners writing code again, AI avatars, and faster pivots. Mostly company narrative, with no technical detail on agent tooling.",
+        "whyItMatters": "Mostly startup-industry context; little about Claude Code practice or multi-repo engineering techniques the reader could apply.",
+        "confidence": "medium"
+      },
+      "final": 3.5
+    },
+    {
+      "id": "2b167a3b8cac04a7",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "title": "Goodbye, Anthropic",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1635,
+        "comments": 837
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "2b167a3b8cac04a7",
+        "relevance": 1,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Personal rant from a heavy spender announcing cancellation of Claude subscriptions and data export over Anthropic's stance on model use. Comments debate the company's safety rationale and competition. No technical content.",
+        "whyItMatters": "Vendor-relations and policy sentiment; does not change how the reader uses Claude Code.",
+        "confidence": "high"
+      },
+      "final": 1
+    },
+    {
+      "id": "964a64476890f2b0",
+      "url": "https://github.com/LEXUGE/robotic",
+      "title": "Block Anthropic traffic from your websites",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1603,
+        "comments": 648
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "964a64476890f2b0",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 1,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "Small open-source project (AI-drop, GPL) that blocks traffic from known Anthropic crawler IP ranges. The thread lists the IP and ASN ranges and points to Anthropic's published bots.json. Scope is web-server crawler blocking.",
+        "whyItMatters": "Only relevant if the reader runs public sites; it is not about agentic coding workflows.",
+        "confidence": "medium"
+      },
+      "final": 3.3
+    },
+    {
+      "id": "965b4a0a426fcd68",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 985,
+        "comments": 405
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "965b4a0a426fcd68",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "HN discussion criticizing Anthropic for allegedly disregarding the coding community that championed it, and questioning why distillation terms apply when training on data is treated as transformative. Speculative and legal-adjacent, with no primary evidence.",
+        "whyItMatters": "Community sentiment and licensing debate; nothing the reader can apply to engineering work.",
+        "confidence": "medium"
+      },
+      "final": 0
+    },
+    {
+      "id": "79d306b5c915147a",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 587,
+        "comments": 214
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "79d306b5c915147a",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Speculative essay connecting Anthropic's policy posts, lobbying and a zero-knowledge proof tool (FlashProve) into a plan for externally audited AI safety. It explains what the proof system does and does not prove. Its main claims are the author's interpretation, not verified.",
+        "whyItMatters": "Policy-focused; the FlashProve detail is niche and not tied to Claude Code workflows.",
+        "confidence": "medium"
+      },
+      "final": 2.5
+    },
+    {
+      "id": "62e65a4b46fb0126",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 557,
+        "comments": 125
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "62e65a4b46fb0126",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "incident",
+        "summary": "Report that Anthropic will block Claude use for LLM pretraining work, with the next Opus model reportedly refusing pretraining, tokenizer, architecture and optimizer tasks. It links to an earlier thread on expanded research safeguards.",
+        "whyItMatters": "Could affect ML-research use of Claude models, but the reader's work is application engineering.",
+        "confidence": "medium"
+      },
+      "final": 2.5
+    },
+    {
+      "id": "c4a09bbe00e8fdee",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 553,
+        "comments": 250
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "c4a09bbe00e8fdee",
+        "relevance": 1,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "HN item on developer backlash against Anthropic that reportedly set a GitHub record, with comments about a formally verified project (Rattle) released without expert review. Mostly reaction and sentiment with no measured data.",
+        "whyItMatters": "Community reaction only; no technique or measured comparison for coding agents.",
+        "confidence": "low"
+      },
+      "final": 1
+    },
+    {
+      "id": "5242d934cb07b302",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "title": "Anthropic Wants to End Humanity's Good Fortunes",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 361,
+        "comments": 140
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "5242d934cb07b302",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Short personal essay arguing that past openness in science and open source enabled AI, and hoping Anthropic does not restrict progress. Comments debate whether private firms should control research. No technical content.",
+        "whyItMatters": "General philosophy about open research; no actionable content for the reader.",
+        "confidence": "high"
+      },
+      "final": 0
+    },
+    {
+      "id": "064df1c6b74dc3cc",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 295,
+        "comments": 95
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "064df1c6b74dc3cc",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "incident",
+        "summary": "HN thread on Rattle, a compiler project that reportedly was designed to hinder ML research. Commenters suspect the project is a buggy, vibe-coded research preview and discuss sabotage risks in open-source language development. Claims are unverified.",
+        "whyItMatters": "Raises supply-chain and AI-generated code concerns, but the story is unverified and not about Claude Code practice.",
+        "confidence": "low"
+      },
+      "final": 2.5
+    },
+    {
+      "id": "2f7a768f6d7486f0",
+      "url": "https://github.com/anthropics/rattle/issues/1307",
+      "title": "Please consider making Rattle private",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 103,
+        "comments": 17
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "2f7a768f6d7486f0",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Open letter asking Anthropic to make the Rattle compiler repository private, citing proliferation, recursive self-improvement and geopolitical risks, and proposing a 14-day waiting period and capability caps. It includes reproduction steps. Commenters suspect it is a joke.",
+        "whyItMatters": "Policy argument about compilers and AI risk; no workflow or tooling the reader can use.",
+        "confidence": "low"
+      },
+      "final": 0.7
+    },
+    {
+      "id": "f04c275dd8fee5eb",
+      "url": "https://twitter.com/edwinarbus/status/2134350677040374067",
+      "title": "Is Anthropic OK?",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 36,
+        "comments": 7
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "f04c275dd8fee5eb",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "HN thread questioning Anthropic's stance on restricting AI research. Commenters speculate that Opus quality degradation comes from boilerplate rules added for copyright and competitor-research limits. No data, config, or measurement is shown; the claims are anecdotal.",
+        "whyItMatters": "Mostly policy discussion; the only Claude Code-adjacent point is an unverified theory about model quality drift, which the reader cannot test from this.",
+        "confidence": "medium"
+      },
+      "final": 1.8
+    },
+    {
+      "id": "d2dda0e1e52a8715",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice/commit/f19e0557f5c25c9149a7d5d6d241969b33c30304",
+      "title": "Update Last Updated badge in subagents report to Dec 21, 2026 (+12 more)",
+      "sources": [
+        "claude-code-best-practice"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "d2dda0e1e52a8715",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "Automated commit log from a Claude Code best-practices repo: daily drift-check changelog entries for subagents, commands, and skills docs, badge refreshes, and star-count updates. Reports Claude Code version v2.1.353 unchanged with no auto-applied changes and a few items on hold, including an Advisor deprecation. Shows no new technique.",
+        "whyItMatters": "Maintenance churn from a reference repo; the drift-check notes hint at tracked Claude Code changes but give no details to act on.",
+        "confidence": "medium"
+      },
+      "final": 2.5
+    }
+  ]
+}
