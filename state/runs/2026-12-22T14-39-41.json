@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-22",
+  "startedAt": "2026-12-22T14:39:41.402Z",
+  "sinceHours": 36,
+  "counts": {
+    "fresh": 20,
+    "candidates": 20,
+    "kept": 6,
+    "low-score": 14
+  },
+  "tokens": 48042,
+  "failedSources": [
+    {
+      "id": "r-claudecode",
+      "error": "HTTP 500 for https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ClaudeCode&after=1797820781&limit=100&sort=desc"
+    },
+    {
+      "id": "r-claudeai",
+      "error": "HTTP 500 for https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ClaudeAI&after=1797820781&limit=100&sort=desc"
+    }
+  ],
+  "items": [
+    {
+      "id": "45befbe68c0dbf79",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "sources": [
+        "latent-space"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "45befbe68c0dbf79",
+        "relevance": 2,
+        "novelty": 1,
+        "actionability": 1,
+        "evidence": 1,
+        "hypeFlags": [
+          "superlatives_without_evidence"
+        ],
+        "category": "release",
+        "summary": "Newsletter roundup of the Opus 5.6 and Sonnet 5.6 launch. It cites Artificial Analysis index scores and per-task costs, and mentions a pretraining-research restriction and developer backlash. The text is secondhand, aggregated from tweets, and uses hype phrasing like 10x and very very good.",
+        "whyItMatters": "Mostly restates the launch; the per-task cost comparisons are the only useful bit, and they are secondhand.",
+        "confidence": "medium"
+      },
+      "final": 3.8
+    },
+    {
+      "id": "ee5146fb78421f96",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "sources": [
+        "latent-space"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "ee5146fb78421f96",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Podcast summary with Y Combinator's Jared Friedman on YC's internal tooling built with Claude Code and its growth from under 1M to 4M lines. Also covers an open-model Office Hours Simulator and post-training comeback talk. It is anecdotal and has no concrete technique for agent workflows.",
+        "whyItMatters": "Some large-codebase growth anecdotes, but no reproducible method or config a Claude Code user could apply.",
+        "confidence": "medium"
+      },
+      "final": 3.5
+    },
+    {
+      "id": "3375bd44f8c685f8",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 1233,
+        "comments": 1320
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "3375bd44f8c685f8",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 2,
+        "hypeFlags": [
+          "vendor_marketing"
+        ],
+        "category": "release",
+        "summary": "Anthropic's launch post for Opus 5.6 and Sonnet 5.6, with a system card link and a benchmark table. Opus 5.6 gains in vision, front-end work and multi-step tasks, with cost-per-task notes. Sonnet 5.6 uses about 10% more cost by default in Claude Code, and effort Low is recommended for cost control. Benchmarks are vendor-reported; RoboDojo and CVE numbers are self-run or internal. Safeguards redirect some AI-research requests.",
+        "whyItMatters": "Practical notes on effort settings and per-task cost changes matter for Claude Code budgeting, though the benchmarks are vendor-reported.",
+        "confidence": "high"
+      },
+      "final": 4.3
+    },
+    {
+      "id": "768fca9ff48d45f5",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 924,
+        "comments": 453
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "768fca9ff48d45f5",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 1,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Blog post arguing Anthropic's high prices and pretraining restrictions are regulatory capture against cheap DeepSeek models. It has a per-request cost table for DeepSeek versus Sonnet via various providers. The regulatory-motive claims are speculative and rest on news quotes.",
+        "whyItMatters": "Mostly policy and motive speculation; the per-request price comparison is the only usable part, and it is estimated.",
+        "confidence": "medium"
+      },
+      "final": 3.3
+    },
+    {
+      "id": "d883ed7472ca991e",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 809,
+        "comments": 197
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "d883ed7472ca991e",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "A user announces cancelling their Anthropic Max subscription over the recent restrictions on math, research, biology and security. The excerpt gives no technical detail.",
+        "whyItMatters": "A subscription-cancellation opinion with no technical content for this reader.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "7b8f6bed15377215",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 721,
+        "comments": 315
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "7b8f6bed15377215",
+        "relevance": 2,
+        "novelty": 1,
+        "actionability": 1,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Ask HN thread on where people moved from Claude Code after the new guardrails. Replies name alternatives: open-weight models via OpenRouter, Goose, OpenCode, Zed's agent panel, Snowflake Cortex CLI, and Google Antigravity. It is anecdotal, with no measurements.",
+        "whyItMatters": "Shows which alternative harnesses people are adopting, but without measured comparisons of coding agent output quality.",
+        "confidence": "low"
+      },
+      "final": 3.7
+    },
+    {
+      "id": "e7c82686d6d94cf0",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 659,
+        "comments": 98
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "e7c82686d6d94cf0",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "incident",
+        "summary": "Anecdotal HN thread where users report Opus 5.5 safeguards blocking genealogy research, possibly triggered by DNA-match content, with speculation that 5.6 preparation caused it. No primary source or reproduction beyond anecdotes.",
+        "whyItMatters": "Shows possible over-refusal in a benign research domain, but the anecdotal evidence gives no actionable config or verified cause.",
+        "confidence": "medium"
+      },
+      "final": 1.8
+    },
+    {
+      "id": "96f349ad0804e67b",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 589,
+        "comments": 92
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "96f349ad0804e67b",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Blog-style post on Claude Sonnet 5.6 and Opus 5.6 release, Anthropic's restriction on pretraining research, and informal demo outputs such as SVG pelicans and an SFO mech animation. Mostly commentary on self-reported benchmarks rather than measured comparisons.",
+        "whyItMatters": "Covers model release context, but its main content is policy commentary and informal demos with no reproducible method for coding workflows.",
+        "confidence": "medium"
+      },
+      "final": 2.5
+    },
+    {
+      "id": "5cebb422ae601150",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "title": "Ask HN: So, where is all the improvement?",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 313,
+        "comments": 399
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "5cebb422ae601150",
+        "relevance": 1,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Ask HN thread debating whether AI coding tools have produced visible industry-wide improvement, with anecdotes about self-built utilities, incident response and replatforming work.",
+        "whyItMatters": "General opinion on AI productivity with no concrete technique or data for the reader's agent workflows.",
+        "confidence": "medium"
+      },
+      "final": 1
+    },
+    {
+      "id": "2438ab9f7e4d27da",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 265,
+        "comments": 73
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "2438ab9f7e4d27da",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "research",
+        "summary": "Data visualization tracing ties between sitting members of Congress and Anthropic's network, including employee gifts, PAC money and lobbying records. It is a policy and political-influence investigation.",
+        "whyItMatters": "Policy and political funding news, which this reader explicitly does not want.",
+        "confidence": "high"
+      },
+      "final": 1.3
+    },
+    {
+      "id": "ab4633fc1c42bd4c",
+      "url": "https://anthwopic.com/constitution-2026",
+      "title": "Cwaude's Constitution",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 95,
+        "comments": 25
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "ab4633fc1c42bd4c",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Satirical parody of Anthropic's constitution for Claude, rewritten with garbled spelling. Contains no technical content.",
+        "whyItMatters": "Satire with no technical content relevant to agent workflows.",
+        "confidence": "high"
+      },
+      "final": 0
+    },
+    {
+      "id": "db8fbd8e42961e43",
+      "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 51,
+        "comments": 3
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "db8fbd8e42961e43",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Title and comments only for a video about Anthropic and AI hype. No excerpt of the content is available to judge.",
+        "whyItMatters": "Generic AI commentary with no visible technical substance.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "61e0f48e8b2dc46c",
+      "url": "https://github.com/KumarSashank",
+      "title": "Kumar Sashank Ghanta",
+      "sources": [
+        "awesome-claude-code"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "61e0f48e8b2dc46c",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "GitHub profile page for the author of the Motiscope plugin, listing repositories and a short bio. No technique or content beyond a repository blurb.",
+        "whyItMatters": "Profile page with no technical content of its own.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "97705a15db37426f",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice/commit/1e4fd2a32ce7551261d559ae39fe5c0e787daeb9",
+      "title": "Update Last Updated badge in subagents report (Dec 22, 2026, v2.1.355) (+13 more)",
+      "sources": [
+        "claude-code-best-practice"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "97705a15db37426f",
+        "relevance": 1,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Commit log from a Claude Code best-practices repo with automated drift-check entries for v2.1.354 and v2.1.355, bumped counts and a new /big-bets command. Lists model updates but gives no details of the changes.",
+        "whyItMatters": "Mentions Claude Code version bumps and a new command, but without details the reader cannot act on it.",
+        "confidence": "low"
+      },
+      "final": 1
+    },
+    {
+      "id": "1609549fe24c1d29",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "title": "v2.1.354",
+      "sources": [
+        "claude-code-releases"
+      ],
+      "tier": 1,
+      "engagement": {},
+      "verdict": "must",
+      "score": {
+        "id": "1609549fe24c1d29",
+        "relevance": 3,
+        "novelty": 3,
+        "actionability": 3,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Claude Code v2.1.354 adds Opus 5.6 and Sonnet 5.6 as defaults, with 1M context and pricing. It changes effort defaults and env overrides (ANTHROPIC_DEFAULT_OPUS_MODEL, CLAUDE_CODE_ENABLE_TODO_TOOLS). New items include sandbox.filesystem.ask, a MEMORY.md 200-line/25KB load-limit warning, and a disableAutoMode setting. Also lists many claude -p and subagent fixes.",
+        "whyItMatters": "Contains concrete settings and env vars that change default behavior, plus claude -p and subagent fixes directly relevant to headless and agent workflows.",
+        "tryThis": "Set sandbox.filesystem.ask for sensitive paths, and check MEMORY.md stays under 200 lines.",
+        "confidence": "high"
+      },
+      "final": 9.3
+    },
+    {
+      "id": "36abcb2e27cffa71",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "sources": [
+        "anthropic-news"
+      ],
+      "tier": 1,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "36abcb2e27cffa71",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "research",
+        "summary": "Anthropic reports on a 14-day waiting period before a new frontier model is used for capabilities research, while still allowing safety work. Its operational policy separates capabilities work (compute multipliers, kernels, RL environments) from safety work by primary goal. Preliminary result: 0.3% of the new model's usage went to paused capabilities work, versus roughly 12% for the prior model.",
+        "whyItMatters": "Shows a concrete method for classifying agent tasks by intent and gating them, a pattern usable for permission rules on agent work.",
+        "confidence": "medium"
+      },
+      "final": 5.8
+    },
+    {
+      "id": "c9b1768c3a2e7fd1",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "title": "Updating Claude’s constitution",
+      "sources": [
+        "anthropic-news",
+        "hacker-news"
+      ],
+      "tier": 1,
+      "engagement": {
+        "points": 37,
+        "comments": 3
+      },
+      "verdict": "skim",
+      "score": {
+        "id": "c9b1768c3a2e7fd1",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 0,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Anthropic publishes v2 of Claude's constitution, shortened and reframed around Claude's role and character. It adds a section on autonomous work with many other AI agents: cooperate with them, refuse illicit behavior, and report it to humans. Safety framing is changed to rest on human-side trust rather than Claude's own ethical confidence. The excerpt is truncated and mostly high-level.",
+        "whyItMatters": "The new multi-agent norms (when to seek approval, not working around obstacles) bear on how agents should behave in your multi-repo workflows.",
+        "confidence": "medium"
+      },
+      "final": 5
+    },
+    {
+      "id": "8fbd812baa4231ae",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "title": "v2.1.355",
+      "sources": [
+        "claude-code-releases"
+      ],
+      "tier": 1,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "8fbd812baa4231ae",
+        "relevance": 2,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Claude Code v2.1.355 release page. The excerpt only says bug fixes and reliability improvements, with no itemized changes visible in the text.",
+        "whyItMatters": "A patch release with no visible detail; the itemized changes would need to be read on the release page.",
+        "confidence": "low"
+      },
+      "final": 2
+    },
+    {
+      "id": "012fc2d3e4908384",
+      "url": "https://github.com/KumarSashank/motiscope",
+      "title": "Motiscope",
+      "sources": [
+        "awesome-claude-code"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "must",
+      "score": {
+        "id": "012fc2d3e4908384",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 3,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "Claude Code plugin and agent skills that measure an animation's timing and easing from a screen recording with ffmpeg and motion-energy analysis, then generate GSAP, CSS, Framer Motion or Lottie code. The README describes the method and per-frame token cost, with a demo comparison but no broad benchmark.",
+        "whyItMatters": "A concrete skill-plus-script pattern combining deterministic measurement with model vision, relevant to React front-end work and reusable as a design.",
+        "confidence": "high"
+      },
+      "final": 7.5
+    },
+    {
+      "id": "f89f85bb9b2da748",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 116,
+        "comments": 16
+      },
+      "verdict": "must",
+      "score": {
+        "id": "f89f85bb9b2da748",
+        "relevance": 3,
+        "novelty": 2,
+        "actionability": 2,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "Open-source plugin for pi, opencode and Claude Code that detects model refusals and reruns the turn on another model, including OpenRouter, DeepSeek or OpenAI-compatible endpoints. Includes install commands and an autopilot env flag, with a regex plus cheap-model classifier and tests. It sends requests to a third-party company.",
+        "whyItMatters": "A Claude Code plugin with hooks-style fallback behavior and env config, useful for over-refusals, though it routes data to other providers.",
+        "confidence": "medium"
+      },
+      "final": 7
+    }
+  ]
+}
