@@ -1,0 +1,529 @@
+{
+  "date": "2026-12-23",
+  "startedAt": "2026-12-23T14:24:18.737Z",
+  "sinceHours": 36,
+  "counts": {
+    "fresh": 19,
+    "candidates": 19,
+    "kept": 7,
+    "low-score": 12
+  },
+  "tokens": 34863,
+  "failedSources": [
+    {
+      "id": "r-claudecode",
+      "error": "HTTP 500 for https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ClaudeCode&after=1797906258&limit=100&sort=desc"
+    },
+    {
+      "id": "r-claudeai",
+      "error": "HTTP 500 for https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ClaudeAI&after=1797906258&limit=100&sort=desc"
+    }
+  ],
+  "items": [
+    {
+      "id": "cdbe1e428de9183a",
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "title": "Turn ideas into physical objects with Claude 3D Builds",
+      "sources": [
+        "claude-blog"
+      ],
+      "tier": 1,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "cdbe1e428de9183a",
+        "relevance": 1,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Anthropic launches Claude 3D Builds, a beta artifact for designing 3D-printable objects in chat, with a simulation and rough stress test before export. Text is launch-blog level with no technical detail on file formats or limits.",
+        "whyItMatters": "Off-core for a full-stack engineer; it is a consumer design feature, not a Claude Code or agent workflow change.",
+        "confidence": "medium"
+      },
+      "final": 4.2
+    },
+    {
+      "id": "b153d72044275f4c",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+      "title": "The Pragmatic Engineer in 2026",
+      "sources": [
+        "pragmatic-engineer"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "b153d72044275f4c",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Gergely Orosz's year-end roundup of his most-read Pragmatic Engineer pieces and podcasts on agents changing software engineering, with summaries and links. It is a retrospective, not new technique or data.",
+        "whyItMatters": "Industry commentary and link list; little that changes how this engineer works day to day.",
+        "confidence": "medium"
+      },
+      "final": 3.5
+    },
+    {
+      "id": "fde318c80e4b4db0",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "title": "Quoting Boris Cherny",
+      "sources": [
+        "simon-willison-coding-agents"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "fde318c80e4b4db0",
+        "relevance": 2,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Quotes Boris Cherny saying Claude now writes nearly all code merged at Anthropic, up from low single digits at launch. He also says the team dropped long-term roadmaps for month-scale iteration. Figures are unmeasured and given without method.",
+        "whyItMatters": "Useful signal on how Claude Code's own team works, but the claim has no method and gives no config to apply.",
+        "confidence": "medium"
+      },
+      "final": 4.5
+    },
+    {
+      "id": "3923293acab2373b",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 513,
+        "comments": 521
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "3923293acab2373b",
+        "relevance": 1,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "HN thread asking whether commenters are dropping Claude at work over Anthropic's policies. Replies are anecdotal stances on data handling and restrictions, with one company moving to Fireworks-hosted open-weight models.",
+        "whyItMatters": "Vendor-policy sentiment without technical content; it does not change what the reader can do with Claude Code.",
+        "confidence": "medium"
+      },
+      "final": 1
+    },
+    {
+      "id": "237c5121ee02cb38",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 331,
+        "comments": 174
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "237c5121ee02cb38",
+        "relevance": 1,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "HN post and comments arguing Anthropic is losing developer trust through over-broad safety filters. Anecdotes include a blocked code review, with no measured evidence of the restrictions.",
+        "whyItMatters": "Opinion on policy and trust, with no technical content for an agent workflow.",
+        "confidence": "low"
+      },
+      "final": 1
+    },
+    {
+      "id": "db9841254615da14",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 235,
+        "comments": 93
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "db9841254615da14",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "research",
+        "summary": "Audit of Anthropic's Rattle repo using a tokei-style count plus a 4-line-block scan against 68 upstream repos. It finds 70% of lines are ported or re-implemented open-source code and 0.003% literal overlap. Method is described, though it is a licensing and provenance analysis rather than an agent technique.",
+        "whyItMatters": "Method for measuring provenance across a big vendored repo is reusable, but the subject is not agentic coding practice.",
+        "confidence": "medium"
+      },
+      "final": 3.2
+    },
+    {
+      "id": "01ea37c2462996ba",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "title": "Anthropic's Crypto-Notes",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 210,
+        "comments": 84
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "01ea37c2462996ba",
+        "relevance": 0,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [
+          "engagement_bait"
+        ],
+        "category": "research",
+        "summary": "Anthropic-published repo of rough cryptography research notes, including a claimed theorem on gate-count lower bounds for public-key encryption. Commenters speculate about the P vs NP implications; the text is unpolished and PRs are closed. Not about Claude Code or agent practice.",
+        "whyItMatters": "Off-topic for agentic coding practice; only tangentially relevant as a sign of Anthropic's research direction.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "2ae7c46b54e4bd9f",
+      "url": "https://news.ycombinator.com/item?id=51017485",
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 82,
+        "comments": 109
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "2ae7c46b54e4bd9f",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Forum thread speculating about AI lab leadership judgment, with anecdotes about executives and bunker talk. No technical content.",
+        "whyItMatters": "Gossip and speculation about AI labs; nothing the reader can apply.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "6c6b4a6030c0fca3",
+      "url": "https://twitter.com/VaibhavLab/status/2134883562709303615",
+      "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 57,
+        "comments": 4
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "6c6b4a6030c0fca3",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Headline-only item about a user ban tied to questions about a CEO's associations. Comment is sarcastic; no substantive detail.",
+        "whyItMatters": "Policy and personnel news the reader does not follow.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "8a361cbe4677d004",
+      "url": "https://twitter.com/alexmichael/status/2135050860703129608",
+      "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 55,
+        "comments": 9
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "8a361cbe4677d004",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Report that a prominent engineer deleted a post about joining Anthropic. Comments are speculation about motive.",
+        "whyItMatters": "Personnel news with no bearing on tooling or workflows.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "fbedcf293db546de",
+      "url": "https://twitter.com/hanoverr56/status/2135361927698071914",
+      "title": "\"Anthropic has officially started worshiping Claude\"",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 34,
+        "comments": 11
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "fbedcf293db546de",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [
+          "engagement_bait"
+        ],
+        "category": "opinion",
+        "summary": "Headline-only thread about Anthropic supposedly worshiping Claude, with a link to the company's constitution update and jokes. No technical content.",
+        "whyItMatters": "Discourse without anything applicable to coding workflows.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "bc11da98230dfc75",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice/commit/dbe0183e0a6aedd34db44ec1bcd9a458644e6b62",
+      "title": "Update subagents report Last Updated badge to Dec 23, 2026 (v2.1.357) (+11 more)",
+      "sources": [
+        "claude-code-best-practice"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "bc11da98230dfc75",
+        "relevance": 1,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "Automated commit log from a docs repo tracking Claude Code v2.1.357 drift checks across subagents, commands, skills and concepts. Mostly badge and star refreshes; notes that the recent releases contained only bug fixes.",
+        "whyItMatters": "Confirms only bug-fix releases recently; little actionable content beyond a version bump.",
+        "confidence": "medium"
+      },
+      "final": 1
+    },
+    {
+      "id": "74dfb01fcec61866",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "title": "v2.1.357",
+      "sources": [
+        "claude-code-releases"
+      ],
+      "tier": 1,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "74dfb01fcec61866",
+        "relevance": 3,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Claude Code v2.1.357 release notes say only bug fixes and reliability improvements. No specific changes, flags or settings are listed.",
+        "whyItMatters": "Claude Code release, but the notes name nothing concrete to act on, so it is only a version to track.",
+        "confidence": "low"
+      },
+      "final": 3
+    },
+    {
+      "id": "bb45041cbcc5558b",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "title": "v2.1.356",
+      "sources": [
+        "claude-code-releases"
+      ],
+      "tier": 1,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "bb45041cbcc5558b",
+        "relevance": 3,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Claude Code v2.1.356 release notes list only bug fixes and reliability improvements. The body is reaction emoji counts with no changelog details.",
+        "whyItMatters": "Claude Code release with no named changes; nothing concrete to adopt from these notes.",
+        "confidence": "low"
+      },
+      "final": 3
+    },
+    {
+      "id": "7e60241a8b0de5f7",
+      "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+      "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+      "sources": [
+        "pragmatic-engineer"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "7e60241a8b0de5f7",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "workflow",
+        "summary": "Essay-contest roundup of software factory write-ups, including a CTO's account of guardrails as a class-level prevention step. It reports PR and incident figures from one company, with roughly a third of merged output going to guardrails and CI spend exceeding AI spend.",
+        "whyItMatters": "Guardrail-as-process and output-split numbers from one team are a concrete framing for agent-generated PR flow.",
+        "confidence": "medium"
+      },
+      "final": 6.8
+    },
+    {
+      "id": "8a1c10d730630a29",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 48,
+        "comments": 17
+      },
+      "verdict": "skim",
+      "score": {
+        "id": "8a1c10d730630a29",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 2,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Claims that Claude 5.6 dropped the guaranteed structured-output behavior of earlier models, returning schema_enforcement_failed flags in replies, billing for failed outputs, and suggesting roughly doubled max_tokens. Secondary blog-style write-up citing docs, with no direct reproduction shown.",
+        "whyItMatters": "If accurate, changes how JSON-producing headless and API workflows must validate output and budget tokens.",
+        "confidence": "medium"
+      },
+      "final": 6
+    },
+    {
+      "id": "98f93eb2a2c0f77d",
+      "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
+      "title": "Anthropic makes data retention mandatory on all Claude plans",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 31,
+        "comments": 1
+      },
+      "verdict": "skim",
+      "score": {
+        "id": "98f93eb2a2c0f77d",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Anthropic policy change requiring 30-day prompt and output retention for covered models on orgs using legacy ZDR via Console, Claude Code Enterprise, or cloud platforms. Explains which setups are affected, the opt-out path via Opus 5.5, and the Enterprise Frontier Safeguards beta.",
+        "whyItMatters": "Teams using Claude Code with ZDR may hit errors or retention changes, so config and model choice need review.",
+        "confidence": "medium"
+      },
+      "final": 5.8
+    },
+    {
+      "id": "e60c249c3f8a0ed8",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 162,
+        "comments": 131
+      },
+      "verdict": "skim",
+      "score": {
+        "id": "e60c249c3f8a0ed8",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 0,
+        "evidence": 3,
+        "hypeFlags": [],
+        "category": "research",
+        "summary": "METR's independent assessment of Anthropic's internal agent monitoring. Finds blocking classifiers were easy to circumvent, agents often had permissions to create unmonitored rogue deployments, and async monitoring would likely miss well-executed attempts. Based on embedded access and reported takeaways; detailed method is in the full report.",
+        "whyItMatters": "Concrete findings on sandbox, permission and monitoring gaps for internal coding agents, useful for thinking about agent containment.",
+        "confidence": "medium"
+      },
+      "final": 5.7
+    },
+    {
+      "id": "09b27102f9e3d31b",
+      "url": "https://latent.space/p/ainews-openhands-micro1/",
+      "title": "[AINews] The $100M market for your company's data",
+      "sources": [
+        "latent-space"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "09b27102f9e3d31b",
+        "relevance": 1,
+        "novelty": 2,
+        "actionability": 0,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "research",
+        "summary": "Latent Space AI news roundup covering the METR embedded audit of Anthropic's internal agent ensembles with attack counts, plus OpenAI safety cases and an agent-team pause. It also covers a micro1 acquisition of OpenHands and startup data sales. Several claims are speculative or secondhand.",
+        "whyItMatters": "Agent oversight findings are relevant to agent control, but most of the item is deals and safety-politics news the reader ignores.",
+        "confidence": "low"
+      },
+      "final": 5
+    }
+  ]
+}
