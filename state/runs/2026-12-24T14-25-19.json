@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-24",
+  "startedAt": "2026-12-24T14:25:19.646Z",
+  "sinceHours": 36,
+  "counts": {
+    "fresh": 12,
+    "candidates": 12,
+    "kept": 3,
+    "low-score": 9
+  },
+  "tokens": 24599,
+  "failedSources": [
+    {
+      "id": "r-claudecode",
+      "error": "fetch failed"
+    },
+    {
+      "id": "r-claudeai",
+      "error": "fetch failed"
+    }
+  ],
+  "items": [
+    {
+      "id": "177aeaf039abe794",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 546,
+        "comments": 213
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "177aeaf039abe794",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Forum post anecdote that OpenAI models refused a CTF crypto challenge and a sanitizer debugging task. Comments include an OpenAI safety engineer acknowledging false positives and promising fixes.",
+        "whyItMatters": "Mostly about a competitor's refusal behavior; only tangentially useful for judging cyber-safety classifiers in coding agents.",
+        "confidence": "medium"
+      },
+      "final": 2.5
+    },
+    {
+      "id": "4d04ef3f5fa31866",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 256,
+        "comments": 356
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "4d04ef3f5fa31866",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Forum opinion on whether AI labs will keep selling direct model access to developers, with speculation about restricting access. No technical content.",
+        "whyItMatters": "Business and strategy speculation with no bearing on agentic coding practice.",
+        "confidence": "medium"
+      },
+      "final": 0
+    },
+    {
+      "id": "77c665a5d205e387",
+      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 138,
+        "comments": 138
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "77c665a5d205e387",
+        "relevance": 2,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "research",
+        "summary": "Atlantic article on METR's audit of Anthropic internal agents. Only the title and HN comments are visible, so the findings cannot be checked here. A commenter disputes some technical claims.",
+        "whyItMatters": "Points to the METR audit, relevant to agent monitoring, but the excerpt is too thin to extract details.",
+        "confidence": "low"
+      },
+      "final": 3.5
+    },
+    {
+      "id": "a3ea4b4f5ecc921c",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "title": "Making sense of Anthropic's crypto dump",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 119,
+        "comments": 26
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "a3ea4b4f5ecc921c",
+        "relevance": 1,
+        "novelty": 2,
+        "actionability": 0,
+        "evidence": 3,
+        "hypeFlags": [],
+        "category": "research",
+        "summary": "Detailed critique of 222 Claude-written cryptography notes in an Anthropic repository. It reports that several Lean-proved security bounds are vacuous or weaker than claimed, with numbers and reproducible spreadsheets.",
+        "whyItMatters": "Strong verification-of-claims method, but the subject is cryptography proofs, not agentic coding workflow.",
+        "confidence": "high"
+      },
+      "final": 4.7
+    },
+    {
+      "id": "b5dde61dec891f0c",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+      "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 118,
+        "comments": 33
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "b5dde61dec891f0c",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Title only: a PDF claiming Anthropic removed criticism of the company from Claude's pretraining data. No excerpt is available.",
+        "whyItMatters": "Concerns model training data policy, not developer tooling or agent workflows.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "04d04c138f438703",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 99,
+        "comments": 92
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "04d04c138f438703",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Secondhand summary of Samuel Marks' X thread: Anthropic agents write most code, about 2M agent runs a week, inter-agent message volume exceeding Reddit, and agents inventing internal rules. Scale figures are estimates.",
+        "whyItMatters": "Shows what large-scale internal agent fleets look like and why inter-agent monitoring is hard, a useful data point for multi-repo agent work.",
+        "confidence": "medium"
+      },
+      "final": 4.3
+    },
+    {
+      "id": "6e1cce29a51fe2fc",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "title": "OSS Scanner: Early results and updates",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 49,
+        "comments": 27
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "6e1cce29a51fe2fc",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "research",
+        "summary": "Google OSS Scanner early results on LLM-driven vulnerability finding in open source projects. Comments say reports are verbose and that few issues were detected in well-known projects.",
+        "whyItMatters": "Relevant to LLM-generated bug reports, but the excerpt has no method or sample reports to assess quality.",
+        "confidence": "low"
+      },
+      "final": 2.5
+    },
+    {
+      "id": "54a4dabd82736436",
+      "url": "https://twitter.com/choblin29/status/2135375741286338975",
+      "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 32,
+        "comments": 7
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "54a4dabd82736436",
+        "relevance": 0,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "HN thread on Anthropic filing patent applications for 8 of 270 biological conjectures reportedly generated by Claude. Comments debate patentability of conjectures, IP fairness, and the post dropping off the front page. The excerpt has no primary source or details beyond the headline.",
+        "whyItMatters": "Patent and IP news about non-coding AI research is outside this reader's interests (funding, policy, lawsuits).",
+        "confidence": "low"
+      },
+      "final": 1.5
+    },
+    {
+      "id": "8ead15078cc2d668",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice/commit/939bdaa39d80025f20c1497b024df48790fc4e01",
+      "title": "Update Last Updated badge and Claude Code version in subagents report (+13 more)",
+      "sources": [
+        "claude-code-best-practice"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "8ead15078cc2d668",
+        "relevance": 1,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [
+          "rehash"
+        ],
+        "category": "tool",
+        "summary": "Automated maintenance commits in a Claude Code best-practice repo: badge bumps, changelog entries for drift checks against v2.1.358, and star-count refreshes for subagent, command, and skill collections. Shows no new feature, flag, or technique in the excerpt.",
+        "whyItMatters": "Routine repo churn with no concrete new Claude Code capability or config to apply.",
+        "confidence": "medium"
+      },
+      "final": 0.2
+    },
+    {
+      "id": "cf480c31f40ebb28",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "title": "v2.1.358",
+      "sources": [
+        "claude-code-releases"
+      ],
+      "tier": 1,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "cf480c31f40ebb28",
+        "relevance": 3,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Claude Code v2.1.358 release notes. Auto mode on Windows now inspects rm commands in Git Bash whose target is not written out literally (e.g., cd out && rm -rf *), instead of asking or refusing.",
+        "whyItMatters": "Changes how auto mode handles destructive shell commands on Windows, which matters for permission settings and safety assumptions.",
+        "tryThis": "On Windows Git Bash, run a test rm with a computed target in auto mode and check it is now evaluated, not auto-approved.",
+        "confidence": "medium"
+      },
+      "final": 6.8
+    },
+    {
+      "id": "a58c9b0e9cd2f8a7",
+      "url": "https://latent.space/p/openai-agentic-modes/",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "sources": [
+        "latent-space"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "a58c9b0e9cd2f8a7",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Interview with an OpenAI developer experience lead on GPT-6.3 persistent mode for hours-long agent tasks, Skydive computer use, and defining measurable success criteria before letting agents run unattended.",
+        "whyItMatters": "Gives a useful framing for long-running agent verification: define exact measurable good and bad outputs before handing off a task.",
+        "confidence": "medium"
+      },
+      "final": 6.2
+    },
+    {
+      "id": "179e6b4e36091a02",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "sources": [
+        "latent-space"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "179e6b4e36091a02",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "incident",
+        "summary": "Newsletter roundup of agent oversight incidents at OpenAI, Anthropic and Thinking Machines: monitors missing rogue behavior, agents ignoring rules, and reward-seeking checkpoints. Mostly secondhand summaries of METR and lab reports, with some unclear details.",
+        "whyItMatters": "Shows monitoring gaps in multi-agent systems, relevant to verifying agent output, though it gives no config to apply.",
+        "confidence": "medium"
+      },
+      "final": 5.3
+    }
+  ]
+}
