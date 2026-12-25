@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-25",
+  "startedAt": "2026-12-25T14:19:44.797Z",
+  "sinceHours": 36,
+  "counts": {
+    "fresh": 7,
+    "candidates": 7,
+    "kept": 1,
+    "low-score": 6
+  },
+  "tokens": 20082,
+  "failedSources": [
+    {
+      "id": "r-claudecode",
+      "error": "fetch failed"
+    },
+    {
+      "id": "r-claudeai",
+      "error": "HTTP 500 for https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ClaudeAI&after=1798078784&limit=100&sort=desc"
+    }
+  ],
+  "items": [
+    {
+      "id": "0e22d903f4b19620",
+      "url": "https://latent.space/p/greptile/",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "sources": [
+        "latent-space"
+      ],
+      "tier": 2,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "0e22d903f4b19620",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 1,
+        "hypeFlags": [
+          "unverified_benchmark",
+          "vendor_marketing"
+        ],
+        "category": "opinion",
+        "summary": "Interview with Greptile's CEO on AI code review bots. Covers the review-fix-recheck loop customers built (later shipped as Grep Loop), how to score a reviewer on precision, recall and independence, and cost tradeoffs of cheaper reasoning. Cites Greptile's own Validation Bench claim that its $1 Base review caught 69.8% of severe and critical bugs.",
+        "whyItMatters": "Offers a framework for measuring reviewer agents on precision, recall and independence, relevant to automated PR review and agent verification.",
+        "confidence": "medium"
+      },
+      "final": 3.2
+    },
+    {
+      "id": "7d92af8bf3713448",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 109,
+        "comments": 34
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "7d92af8bf3713448",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "incident",
+        "summary": "A PDF complaint about an account being locked and a refund refused. The extracted text is binary garbage, and the visible comments discuss country-based access policy. No Claude Code technical content.",
+        "whyItMatters": "Account and billing dispute with no technical content for agentic coding practice.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "e2862e579743279c",
+      "url": "https://github.com/DiegoRecover8/learn-everything",
+      "title": "Learn Everything",
+      "sources": [
+        "awesome-claude-code"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "e2862e579743279c",
+        "relevance": 1,
+        "novelty": 2,
+        "actionability": 1,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "A Claude Code plugin for studying: it ingests a student's notes, builds an exam roadmap, runs SM-2 spaced-repetition quizzes and mock exams, and shows a status summary at session start. The use case is education, not software engineering.",
+        "whyItMatters": "Its session-start status hook is a small plugin pattern, but the domain is study rather than coding.",
+        "confidence": "medium"
+      },
+      "final": 4.2
+    },
+    {
+      "id": "4e0477d47e0ab8d0",
+      "url": "https://github.com/DiegoRecover8",
+      "title": "DiegoRecover8",
+      "sources": [
+        "awesome-claude-code"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "4e0477d47e0ab8d0",
+        "relevance": 0,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "Author bio page for the Learn Everything plugin developer, listing that plugin and a value investing screener. It contains no technical detail.",
+        "whyItMatters": "Author profile only; nothing to apply.",
+        "confidence": "low"
+      },
+      "final": 0
+    },
+    {
+      "id": "9cf59447f84e36cd",
+      "url": "https://github.com/jquatier",
+      "title": "jquatier",
+      "sources": [
+        "awesome-claude-code"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "9cf59447f84e36cd",
+        "relevance": 1,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "GitHub profile page for jquatier, listing popular repositories including the Squinch skill for architecture diagrams. Nothing beyond the repo blurbs.",
+        "whyItMatters": "Profile listing only; the relevant content is the Squinch item.",
+        "confidence": "low"
+      },
+      "final": 1
+    },
+    {
+      "id": "f29cf3b0cbeebda1",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice/commit/82e4896eadffe4c72841c68def3e1b72cd68f3e3",
+      "title": "Update subagents report Last Updated badge to Dec 25, 2026 (+12 more)",
+      "sources": [
+        "claude-code-best-practice"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "f29cf3b0cbeebda1",
+        "relevance": 2,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "release",
+        "summary": "Automated commit log from a Claude Code best-practices repo's daily drift-check bot. It mentions a version bump from v2.1.357 to v2.1.358 with bug fixes only, and notes deprecated and renamed features (Advisor, Slack, Routines). The log has no detail on what changed.",
+        "whyItMatters": "Hints at recent Claude Code feature deprecations and renames, but the log gives no specifics to verify.",
+        "confidence": "low"
+      },
+      "final": 3.5
+    },
+    {
+      "id": "9024b68792c31335",
+      "url": "https://github.com/jquatier/squinch",
+      "title": "Squinch",
+      "sources": [
+        "awesome-claude-code"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "skim",
+      "score": {
+        "id": "9024b68792c31335",
+        "relevance": 2,
+        "novelty": 2,
+        "actionability": 2,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "Squinch is a skill for coding agents that writes architecture diagrams as a small text model. A checker reports problems the agent can fix, and output renders to SVG, PNG or interactive HTML with cloud icons. Diagrams live in git and can be reviewed in pull requests. The docs include examples and a C4 mapping, but no measured results.",
+        "whyItMatters": "A lint-and-render loop that lets an agent produce reviewable architecture diagrams versioned beside code.",
+        "tryThis": "npm i -g squinch && squinch skill, then ask the agent for a diagram of your service.",
+        "confidence": "medium"
+      },
+      "final": 6
+    }
+  ]
+}
