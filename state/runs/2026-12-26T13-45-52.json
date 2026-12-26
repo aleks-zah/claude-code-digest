@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-26",
+  "startedAt": "2026-12-26T13:45:52.133Z",
+  "sinceHours": 36,
+  "counts": {
+    "fresh": 5,
+    "candidates": 5,
+    "kept": 1,
+    "low-score": 4
+  },
+  "tokens": 13871,
+  "failedSources": [
+    {
+      "id": "r-claudecode",
+      "error": "fetch failed"
+    },
+    {
+      "id": "r-claudeai",
+      "error": "HTTP 500 for https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ClaudeAI&after=1798163152&limit=100&sort=desc"
+    }
+  ],
+  "items": [
+    {
+      "id": "1259f653ad5863e4",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 415,
+        "comments": 268
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "1259f653ad5863e4",
+        "relevance": 2,
+        "novelty": 1,
+        "actionability": 1,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Commenters complain that Opus 5.6 and 5.5 safeguards fire on harmless tasks like genealogy data, and that the model over-applies stated rulings, codifying them into docs folders. Anecdotal, no measurements.",
+        "whyItMatters": "Shows over-compliance with self-generated rules in long sessions, so periodic cleanup of model-written docs matters for agent reliability.",
+        "tryThis": "Periodically ask the agent to audit its self-written rule files and remove redundant or over-applied constraints.",
+        "confidence": "medium"
+      },
+      "final": 4.3
+    },
+    {
+      "id": "977dd5f6b313084e",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 332,
+        "comments": 222
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "977dd5f6b313084e",
+        "relevance": 1,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "opinion",
+        "summary": "Discussion of whether Anthropic's privacy policy lets opted-out traces feed RL environments or internal agents, and whether subscriptions are subsidized. Commenters mostly speculate; a few offer unsourced reasoning.",
+        "whyItMatters": "Data-policy and pricing speculation, which the reader's profile excludes.",
+        "confidence": "medium"
+      },
+      "final": 1.8
+    },
+    {
+      "id": "59dfe4b3e1da1147",
+      "url": "https://github.com/cl3m/swift-native",
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 42,
+        "comments": 13
+      },
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "59dfe4b3e1da1147",
+        "relevance": 0,
+        "novelty": 1,
+        "actionability": 0,
+        "evidence": 1,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "Proof-of-concept framework letting developers write SwiftUI-style Swift that renders native iOS and Android views via React Native's renderer, with hot reload. Built with Claude Code, but it is a mobile framework with no agent workflow content.",
+        "whyItMatters": "Mobile UI framework outside the reader's React, Go and Neo4j stack, with no agentic coding technique.",
+        "confidence": "high"
+      },
+      "final": 1.5
+    },
+    {
+      "id": "842814300ff5efc9",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice/commit/b2e884c5ba80373b558fb5a6aa3bb78ef71d0706",
+      "title": "Update subagents report Last Updated badge to Dec 26, 2026 (+13 more)",
+      "sources": [
+        "claude-code-best-practice"
+      ],
+      "tier": 3,
+      "engagement": {},
+      "verdict": "drop",
+      "reason": "low-score",
+      "score": {
+        "id": "842814300ff5efc9",
+        "relevance": 1,
+        "novelty": 0,
+        "actionability": 0,
+        "evidence": 0,
+        "hypeFlags": [],
+        "category": "tool",
+        "summary": "Automated commit log from a claude-code-best-practice repo: daily drift-check badges, star-count refreshes and changelog entries for subagents, commands and skills. No new feature, flag or technique is described in the excerpt.",
+        "whyItMatters": "Routine repo maintenance commits; they only signal that the best-practice repo tracks Claude Code changes.",
+        "confidence": "medium"
+      },
+      "final": 1
+    },
+    {
+      "id": "581a940e6abd6410",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "title": "Bash is the only tool a coding agent needs",
+      "sources": [
+        "hacker-news"
+      ],
+      "tier": 3,
+      "engagement": {
+        "points": 107,
+        "comments": 108
+      },
+      "verdict": "must",
+      "score": {
+        "id": "581a940e6abd6410",
+        "relevance": 3,
+        "novelty": 2,
+        "actionability": 2,
+        "evidence": 2,
+        "hypeFlags": [],
+        "category": "research",
+        "summary": "Author compares agent tool sets (read, write, edit, bash) against bash-only across ten hidden-check tasks, 30 runs per model. Bash-only passed as often and used 20-38% fewer input tokens, with fewer steps. Real Claude Code history shows Opus 5.6 made no code edits via edit tool. Method and token tables are included, and a counting script is linked. Model names are unverified and the post promotes the author's own agent.",
+        "whyItMatters": "Gives measured evidence that trimming the tool list cuts token cost without hurting pass rates, directly relevant to Claude Code tool configuration.",
+        "tryThis": "Run the linked script on your Claude Code history and compare bash-only versus full tool list token use.",
+        "confidence": "medium"
+      },
+      "final": 7.7
+    }
+  ]
+}
